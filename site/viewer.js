@@ -1,8 +1,11 @@
 // Simple viewer: reads data.json, draws each artwork as a tiny image tile,
 // switches between the 10 layouts, and shows metadata + 5 neighbours on click.
+// The Search tab filters artworks by their metadata: matches stay bright on the map.
 
 const el = (id) => document.getElementById(id);
 let data, tiles = [], selected = null;
+let matches = null;            // null = no filter active, else array of matching indices
+let searchIndex = [];          // per image: { text, classes, colls, maker, years }
 
 fetch("data.json")
   .then((r) => r.json())
@@ -20,7 +23,7 @@ function setup() {
     const t = document.createElement("div");
     t.className = "pt";
     t.title = img.meta.Title || img.key;
-    t.onclick = (e) => { e.stopPropagation(); select(i); };
+    t.onclick = (e) => { e.stopPropagation(); select(i, true); };
     map.appendChild(t);
     tiles.push(t);
   });
@@ -29,9 +32,10 @@ function setup() {
   el("model").onchange = el("method").onchange = draw;
   el("size").oninput = draw;
   window.onresize = draw;
-  el("close").onclick = clearSelection;
   document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => showTab(b.dataset.tab)));
 
+  setupSearch();
+  renderEmptyDetail();
   draw();
 }
 
@@ -59,13 +63,19 @@ function draw() {
     t.style.backgroundPosition = `${-sx * scale}px ${-sy * scale}px`;
   });
 
-  const q = data.quality[el("model").value][el("method").value + "_trustworthiness"];
-  el("status").textContent = `${data.images.length} objects · ${key} · trustworthiness ${q}`;
+  updateStatus();
   if (selected !== null) select(selected);             // refresh neighbours for the new model
 }
 
-// Click an artwork: highlight it + its 5 neighbours, fill the side panel
-function select(i) {
+function updateStatus() {
+  const key = el("model").value + "_" + el("method").value;
+  const q = data.quality[el("model").value][el("method").value + "_trustworthiness"];
+  const m = matches ? ` · ${matches.length} matching` : "";
+  el("status").textContent = `${data.images.length} objects${m} · ${key} · trustworthiness ${q}`;
+}
+
+// Click an artwork: highlight it + its 5 neighbours, fill the Metadata/Neighbours tabs
+function select(i, openMeta = false) {
   selected = i;
   const img = data.images[i];
   const nn = data.neighbours[el("model").value][i];   // [[index, score], ...]
@@ -75,15 +85,12 @@ function select(i) {
   nn.forEach(([j]) => tiles[j].classList.add("neighbour"));
   el("map").classList.add("has-selection");
 
-  el("panel").hidden = false;
-  el("panel-img").src = img.panel;
-
-  // Metadata tab: every non-empty field
-  el("tab-meta").innerHTML = "<dl>" + Object.entries(img.meta)
+  // Metadata tab: image + every non-empty field
+  el("tab-meta").innerHTML = `<img id="panel-img" src="${img.panel}" alt=""><dl>` + Object.entries(img.meta)
     .filter(([k, v]) => v !== null && v !== "" && k !== "image_url")
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("") +
     (img.agreement !== null ? `<dt>Agreement across models</dt><dd>${img.agreement}</dd>` : "") +
-    "</dl>";
+    `<dt>Index in data</dt><dd>${i}</dd></dl>`;
 
   // Neighbours tab: 5 most similar in this model's full embedding space
   el("tab-nn").innerHTML = `<p>Most similar according to <b>${el("model").value}</b>:</p>` + nn.map(([j, score]) => {
@@ -92,19 +99,163 @@ function select(i) {
             <div>${esc(o.meta.Title || o.key)}<div class="score">similarity ${score}</div></div></div>`;
   }).join("");
   el("tab-nn").querySelectorAll(".nn").forEach((d) => (d.onclick = () => select(+d.dataset.j)));
+
+  el("results").querySelectorAll(".result").forEach((r) => r.classList.toggle("active", +r.dataset.i === i));
+  if (openMeta) showTab("meta");
 }
 
 function clearSelection() {
   selected = null;
   tiles.forEach((t) => t.classList.remove("selected", "neighbour"));
   el("map").classList.remove("has-selection");
-  el("panel").hidden = true;
+  el("results").querySelectorAll(".result.active").forEach((r) => r.classList.remove("active"));
+  renderEmptyDetail();
+}
+
+function renderEmptyDetail() {
+  el("tab-meta").innerHTML = el("tab-nn").innerHTML =
+    `<p class="empty">Click an artwork on the map or in the search results.</p>`;
 }
 
 function showTab(name) {
   document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === name));
-  el("tab-meta").hidden = name !== "meta";
-  el("tab-nn").hidden = name !== "nn";
+  for (const t of ["search", "meta", "nn"]) el("tab-" + t).hidden = name !== t;
+}
+
+// --------------------------------------------------------------------------
+// Search tab
+// --------------------------------------------------------------------------
+
+function setupSearch() {
+  const split = (v) => (v ? String(v).split(" | ").map((s) => s.trim()).filter(Boolean) : []);
+
+  searchIndex = data.images.map((img) => {
+    const m = img.meta;
+    return {
+      text: norm([img.key, ...Object.entries(m).filter(([k]) => k !== "image_url").map(([, v]) => v ?? "")].join(" ")),
+      classes: split(m.Classifications),
+      colls: split(m.Collections),
+      maker: m["Primary Maker"] || "",
+      years: parseYears(m.Date),
+    };
+  });
+
+  fillSelect("f-class", searchIndex.flatMap((s) => s.classes));
+  fillSelect("f-coll", searchIndex.flatMap((s) => s.colls));
+  fillSelect("f-maker", searchIndex.map((s) => s.maker).filter(Boolean));
+
+  for (const id of ["q", "f-from", "f-to"]) el(id).oninput = runSearch;
+  for (const id of ["f-class", "f-coll", "f-maker"]) el(id).onchange = runSearch;
+  el("reset").onclick = () => {
+    for (const id of ["q", "f-from", "f-to", "f-class", "f-coll", "f-maker"]) el(id).value = "";
+    runSearch();
+  };
+  el("export").onclick = exportMatches;
+  runSearch();
+}
+
+// Dropdown of distinct values with counts, most common first
+function fillSelect(id, values) {
+  const counts = new Map();
+  values.forEach((v) => counts.set(v, (counts.get(v) || 0) + 1));
+  const sel = el(id);
+  sel.add(new Option("Any", ""));
+  [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .forEach(([v, n]) => sel.add(new Option(`${v} (${n})`, v)));
+}
+
+function runSearch() {
+  const terms = norm(el("q").value).split(/\s+/).filter(Boolean);
+  const cls = el("f-class").value, coll = el("f-coll").value, maker = el("f-maker").value;
+  const from = el("f-from").value === "" ? null : +el("f-from").value;
+  const to = el("f-to").value === "" ? null : +el("f-to").value;
+  const active = terms.length || cls || coll || maker || from !== null || to !== null;
+
+  const hits = [];
+  searchIndex.forEach((s, i) => {
+    if (!terms.every((t) => s.text.includes(t))) return;
+    if (cls && !s.classes.includes(cls)) return;
+    if (coll && !s.colls.includes(coll)) return;
+    if (maker && s.maker !== maker) return;
+    if (from !== null || to !== null) {
+      if (!s.years) return;                              // undated objects drop out of a year filter
+      if (from !== null && s.years[1] < from) return;    // keep anything whose date range overlaps
+      if (to !== null && s.years[0] > to) return;
+    }
+    hits.push(i);
+  });
+
+  matches = active ? hits : null;
+  const hitSet = new Set(hits);
+  tiles.forEach((t, i) => t.classList.toggle("dim", !!active && !hitSet.has(i)));
+  el("map").classList.toggle("filtering", !!active);
+
+  el("match-count").textContent = active ? `${hits.length} of ${data.images.length} match` : `${data.images.length} objects`;
+  el("export").disabled = !hits.length;
+  renderResults(active ? hits : []);
+  updateStatus();
+}
+
+function renderResults(list) {
+  const box = el("results");
+  if (!matches) { box.innerHTML = `<p class="empty">Type or pick a filter to find artworks.</p>`; return; }
+  if (!list.length) { box.innerHTML = `<p class="empty">No artworks match.</p>`; return; }
+  box.innerHTML = list.map((i) => {
+    const m = data.images[i].meta;
+    const sub = [m["Primary Maker"], m.Date, m.Classifications].filter(Boolean).map(esc).join(" · ");
+    return `<div class="nn result${i === selected ? " active" : ""}" data-i="${i}"><img src="${data.images[i].panel}" alt="" loading="lazy">
+            <div>${esc(m.Title || data.images[i].key)}<div class="sub">${sub}</div></div></div>`;
+  }).join("");
+  box.querySelectorAll(".result").forEach((r) => (r.onclick = () => select(+r.dataset.i)));
+}
+
+// Download the matching objects: index = row in every model's embedding (reference order)
+function exportMatches() {
+  if (!matches || !matches.length) return;
+  const key = el("model").value + "_" + el("method").value;
+  const cols = ["index", "object_number", "title", "maker", "date", "classification", "collections", `x_${key}`, `y_${key}`];
+  const rows = matches.map((i) => {
+    const m = data.images[i].meta, [x, y] = data.layouts[key][i];
+    return [i, data.images[i].key, m.Title, m["Primary Maker"], m.Date, m.Classifications, m.Collections, x, y];
+  });
+  const csv = [cols, ...rows].map((r) => r.map(csvCell).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv;charset=utf-8" }));
+  a.download = "nasher_selection.csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// --------------------------------------------------------------------------
+// Helpers
+// --------------------------------------------------------------------------
+
+// lower-case and strip accents, so "chimu" finds "Chimú"
+function norm(s) {
+  return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+}
+
+// "c. 1490" -> [1490,1490]; "100 BCE–100 CE" -> [-100,100]; "19th century" -> [1800,1899]
+function parseYears(date) {
+  if (!date) return null;
+  const parts = String(date).split(/\s*[–—]\s*|\s+-\s+|(?<=\d)-(?=\d)|\s+or\s+/i);
+  const lastBCE = /\bB\.?C/i.test(parts[parts.length - 1]);
+  const ranges = parts.map((p) => {
+    const bce = /\bB\.?C/i.test(p) || (lastBCE && !/\b(C\.?E|A\.?D)\b/i.test(p));
+    const c = p.match(/(\d+)(?:st|nd|rd|th)\s*(?:century|c\.)/i)
+      || p.match(/^\D*?(\d+)(?:st|nd|rd|th)\s*$/i);   // first half of "late 14th–early 15th century"
+    let lo, hi;
+    if (c) { const n = +c[1]; lo = (n - 1) * 100; hi = n * 100 - 1; }
+    else { const y = p.match(/(\d{1,4})/); if (!y) return null; lo = hi = +y[1]; }
+    return bce ? [-hi, -lo] : [lo, hi];
+  }).filter(Boolean);
+  if (!ranges.length) return null;
+  return [Math.min(...ranges.map((r) => r[0])), Math.max(...ranges.map((r) => r[1]))];
+}
+
+function csvCell(v) {
+  const s = v === null || v === undefined ? "" : String(v);
+  return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
 function esc(v) {

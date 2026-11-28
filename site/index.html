@@ -17,14 +17,32 @@
   <main>
     <div id="map"></div>
 
-    <aside id="panel" hidden>
-      <button id="close" aria-label="Close">×</button>
-      <img id="panel-img" alt="">
+    <aside id="panel">
       <div class="tabs">
-        <button data-tab="meta" class="active">Metadata</button>
+        <button data-tab="search" class="active">Search</button>
+        <button data-tab="meta">Metadata</button>
         <button data-tab="nn">Neighbours</button>
       </div>
-      <div id="tab-meta"></div>
+
+      <div id="tab-search">
+        <input id="q" type="search" placeholder="Search title, maker, medium, credit…" autocomplete="off">
+        <label class="field">Classification <select id="f-class"></select></label>
+        <label class="field">Collection <select id="f-coll"></select></label>
+        <label class="field">Maker <select id="f-maker"></select></label>
+        <div class="years">
+          <label class="field">From year <input id="f-from" type="number" placeholder="e.g. -500"></label>
+          <label class="field">To year <input id="f-to" type="number" placeholder="e.g. 1900"></label>
+        </div>
+        <p class="hint">Use negative years for BCE.</p>
+        <div class="search-actions">
+          <span id="match-count"></span>
+          <button id="reset">Reset</button>
+          <button id="export" title="Download the matching objects as CSV">Export CSV</button>
+        </div>
+        <div id="results"></div>
+      </div>
+
+      <div id="tab-meta" hidden></div>
       <div id="tab-nn" hidden></div>
     </aside>
   </main>
