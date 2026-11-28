@@ -1,0 +1,11 @@
+{
+  "model": "google/vit-base-patch16-224",
+  "revision": "main",
+  "image_size": 224,
+  "pooling": "cls",
+  "normalized": true,
+  "shape": [
+    315,
+    768
+  ]
+}
