@@ -1,0 +1,55 @@
+{
+  "params": {
+    "seed": 42,
+    "k_neighbours": 5,
+    "pca_dims": 50,
+    "umap_n_neighbors": 15,
+    "umap_min_dist": 0.3,
+    "tsne_perplexity": 30.0,
+    "decimals": 4,
+    "nudge": true,
+    "nudge_min_dist": 0.015,
+    "panel_size": 300,
+    "sprite_cell": 96,
+    "sprite_match_max_err": 0.08
+  },
+  "reference": "clip",
+  "inputs": {
+    "clip": {
+      "emb": "CLIP_out/CLIP_embeddings.npy",
+      "csv": "CLIP_out/CLIP_embeddings_index.csv",
+      "dim": 512,
+      "id_col": "Object number"
+    },
+    "dinov2": {
+      "emb": "dinov2_output/embeddings.npy",
+      "csv": "dinov2_output/metadata.csv",
+      "dim": 768,
+      "id_col": "filename"
+    },
+    "vit": {
+      "emb": "vit_output/embeddings.npy",
+      "csv": "vit_output/metadata.csv",
+      "dim": 768,
+      "id_col": "filename"
+    },
+    "hsv": {
+      "emb": "hsv_output/hsv_embeddings.npy",
+      "csv": "hsv_output/metadata.csv",
+      "dim": 3072,
+      "id_col": "filename"
+    },
+    "depth": {
+      "emb": "depth_out/embeddings.npz",
+      "csv": "depth_out/metadata.csv",
+      "dim": 293,
+      "id_col": "id"
+    }
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.6.0",
+    "scipy": "1.18.1"
+  }
+}

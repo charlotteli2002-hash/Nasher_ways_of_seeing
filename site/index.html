@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nasher collection — how five models see it</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <label>Model <select id="model"></select></label>
+    <label>Method <select id="method"></select></label>
+    <label>Image size <input id="size" type="range" min="12" max="64" value="28"></label>
+    <span id="status">Loading…</span>
+  </header>
+
+  <main>
+    <div id="map"></div>
+
+    <aside id="panel" hidden>
+      <button id="close" aria-label="Close">×</button>
+      <img id="panel-img" alt="">
+      <div class="tabs">
+        <button data-tab="meta" class="active">Metadata</button>
+        <button data-tab="nn">Neighbours</button>
+      </div>
+      <div id="tab-meta"></div>
+      <div id="tab-nn" hidden></div>
+    </aside>
+  </main>
+
+  <script src="viewer.js"></script>
+</body>
+</html>

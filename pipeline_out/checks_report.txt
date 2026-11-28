@@ -1,0 +1,64 @@
+[OK   ] inputs     clip: CLIP_out/CLIP_embeddings.npy + CLIP_out/CLIP_embeddings_index.csv
+[OK   ] inputs     dinov2: dinov2_output/embeddings.npy + dinov2_output/metadata.csv
+[OK   ] inputs     vit: vit_output/embeddings.npy + vit_output/metadata.csv
+[OK   ] inputs     hsv: hsv_output/hsv_embeddings.npy + hsv_output/metadata.csv
+[OK   ] inputs     depth: depth_out/embeddings.npz + depth_out/metadata.csv
+[OK   ] inputs     315 images in CLIP_images/
+[OK   ] inputs     reference model: clip
+[OK   ] clip       embeddings (315, 512), dtype float32
+[OK   ] clip       metadata rows match (315)
+[OK   ] clip       no NaN/inf/zero rows
+[OK   ] clip       using CSV column 'Object number' as image id
+[OK   ] clip       every row has an image file
+[WARN ] clip       4 groups of identical embeddings (same picture?): [['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2021.22.1.a', '2021.22.1.b']]
+[OK   ] clip       row order aligned
+[OK   ] clip       layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.912, 'tsne_trustworthiness': 0.955}
+[OK   ] clip       top-5 neighbours (median cosine of 1st neighbour 0.839)
+[OK   ] dinov2     embeddings (315, 768), dtype float32
+[OK   ] dinov2     metadata rows match (315)
+[OK   ] dinov2     no NaN/inf/zero rows
+[OK   ] dinov2     using CSV column 'filename' as image id
+[OK   ] dinov2     every row has an image file
+[WARN ] dinov2     4 groups of identical embeddings (same picture?): [['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2021.22.1.a', '2021.22.1.b']]
+[WARN ] dinov2     row order differed from reference — reordered by image id
+[OK   ] dinov2     row order aligned
+[OK   ] dinov2     layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.923, 'tsne_trustworthiness': 0.941}
+[OK   ] dinov2     top-5 neighbours (median cosine of 1st neighbour 0.578)
+[OK   ] vit        embeddings (315, 768), dtype float32
+[OK   ] vit        metadata rows match (315)
+[OK   ] vit        no NaN/inf/zero rows
+[OK   ] vit        using CSV column 'filename' as image id
+[OK   ] vit        every row has an image file
+[WARN ] vit        4 groups of identical embeddings (same picture?): [['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2021.22.1.a', '2021.22.1.b']]
+[WARN ] vit        row order differed from reference — reordered by image id
+[OK   ] vit        row order aligned
+[OK   ] vit        layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.94, 'tsne_trustworthiness': 0.954}
+[OK   ] vit        top-5 neighbours (median cosine of 1st neighbour 0.566)
+[OK   ] hsv        embeddings (315, 3072), dtype float32
+[OK   ] hsv        metadata rows match (315)
+[OK   ] hsv        no NaN/inf/zero rows
+[OK   ] hsv        using CSV column 'filename' as image id
+[OK   ] hsv        every row has an image file
+[WARN ] hsv        4 groups of identical embeddings (same picture?): [['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2021.22.1.a', '2021.22.1.b']]
+[WARN ] hsv        row order differed from reference — reordered by image id
+[OK   ] hsv        row order aligned
+[OK   ] hsv        layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.909, 'tsne_trustworthiness': 0.949}
+[OK   ] hsv        top-5 neighbours (median cosine of 1st neighbour 0.671)
+[OK   ] depth      embeddings (315, 293), dtype float64
+[OK   ] depth      metadata rows match (315)
+[OK   ] depth      no NaN/inf/zero rows
+[OK   ] depth      using CSV column 'id' as image id
+[OK   ] depth      every row has an image file
+[WARN ] depth      4 groups of identical embeddings (same picture?): [['2021.22.1.a', '2021.22.1.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b']]
+[WARN ] depth      row order differed from reference — reordered by image id
+[OK   ] depth      row order aligned
+[OK   ] depth      layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.951, 'tsne_trustworthiness': 0.967}
+[OK   ] depth      top-5 neighbours (median cosine of 1st neighbour 0.793)
+[OK   ] layouts    10 layouts aligned to clip_umap and scaled to [0,1]
+[OK   ] sprite     built new sprite, 96px cells
+[OK   ] images     315 panel images written
+[WARN ] metadata   3 objects in nasher_objects.csv have no image/embedding (left out): ['2024.2.4', '2025.13.28', '2025.14.1']
+[OK   ] metadata   11 fields per object from nasher_objects.csv
+[OK   ] export     site/data.json (323 KB)
+
+0 error(s)
