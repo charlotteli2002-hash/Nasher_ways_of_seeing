@@ -1,4 +1,4 @@
-"""Extract image embeddings from CLIP_images/ beside this script.
+"""Extract image embeddings from CLIP_images/ in the project folder.
 Install: pip install -U "transformers>=4.56" torch torchvision pillow numpy
 DINOv3 requires approved model access and: hf auth login
 """
@@ -11,7 +11,7 @@ import torch.nn.functional as F
 from PIL import Image, ImageOps
 from transformers import AutoImageProcessor, ViTModel
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # project folder (one level above embedding_code)
 IMAGE_DIR = ROOT / "CLIP_images"
 OUTPUT_DIR = ROOT / "vit_output"
 MODEL_ID = "google/vit-base-patch16-224"

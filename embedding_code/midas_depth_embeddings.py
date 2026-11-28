@@ -35,6 +35,7 @@ CLIP_PCT = (2, 98)     # robust normalization percentiles
 IMG_DIR = "CLIP_images"  # images downloaded by CLIP.py
 OUT = "depth_out"
 IMG_EXTS = (".jpg", ".jpeg", ".png")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # project folder (one level above embedding_code)
 # --------------------------------------------
 
 
@@ -166,4 +167,6 @@ def plot_umap(paths, grid, hist, stats):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else IMG_DIR)
+    img_dir = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else IMG_DIR  # resolve before changing folder
+    os.chdir(ROOT)  # CLIP_images/ and depth_out/ live in the project folder
+    main(img_dir)

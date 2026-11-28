@@ -11,11 +11,11 @@ Usage:
 
 Outputs:
     CLIP_images/<object number>.jpg   images fetched via IIIF (cached; re-runs skip them)
-    CLIP_embeddings.npy          (N, 512) float32, L2-normalised -> dot product = cosine
-    CLIP_embeddings_index.csv         row i of the matrix <-> object metadata
+    CLIP_out/CLIP_embeddings.npy      (N, 512) float32, L2-normalised -> dot product = cosine
+    CLIP_out/CLIP_embeddings_index.csv  row i of the matrix <-> object metadata
 """
 
-import argparse, os, re, time
+import argparse, os, re, sys, time
 from io import BytesIO
 
 import numpy as np
@@ -24,11 +24,15 @@ import torch
 from PIL import Image
 from transformers import CLIPModel, CLIPProcessor
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # project folder (one level above embedding_code)
+sys.path.insert(0, ROOT)  # so data_strip.py in the project folder can be imported
+
 from data_strip import session, DELAY  # reuse the same polite HTTP session
 
 MODEL_ID = "openai/clip-vit-base-patch32"  # try "openai/clip-vit-large-patch14" for better quality
 CSV = "nasher_objects.csv"
 IMG_DIR = "CLIP_images"
+OUT_DIR = "CLIP_out"
 SIZE = "512,"  # IIIF size param; CLIP only needs 224px, 512 leaves headroom
 
 
@@ -88,15 +92,16 @@ def build():
     model, proc, device = load_model()
     emb = embed_images(df["local_image"].tolist(), model, proc, device)
 
-    np.save("CLIP_embeddings.npy", emb)
+    os.makedirs(OUT_DIR, exist_ok=True)
+    np.save(os.path.join(OUT_DIR, "CLIP_embeddings.npy"), emb)
     cols = ["Object number", "Title", "Primary Maker", "Date", "Classifications", "local_image", "image_url"]
-    df[cols].to_csv("CLIP_embeddings_index.csv", index=False, encoding="utf-8-sig")
-    print(f"Saved {emb.shape} to CLIP_embeddings.npy and CLIP_embeddings_index.csv")
+    df[cols].to_csv(os.path.join(OUT_DIR, "CLIP_embeddings_index.csv"), index=False, encoding="utf-8-sig")
+    print(f"Saved {emb.shape} to {OUT_DIR}/CLIP_embeddings.npy and CLIP_embeddings_index.csv")
 
 
 def search(vec, k):
-    emb = np.load("CLIP_embeddings.npy")
-    idx = pd.read_csv("CLIP_embeddings_index.csv", encoding="utf-8-sig")
+    emb = np.load(os.path.join(OUT_DIR, "CLIP_embeddings.npy"))
+    idx = pd.read_csv(os.path.join(OUT_DIR, "CLIP_embeddings_index.csv"), encoding="utf-8-sig")
     scores = emb @ vec
     for i in np.argsort(-scores)[:k]:
         r = idx.iloc[i]
@@ -109,6 +114,9 @@ if __name__ == "__main__":
     ap.add_argument("--like", help="path to an image to find similar objects")
     ap.add_argument("-k", type=int, default=10)
     args = ap.parse_args()
+    if args.like:
+        args.like = os.path.abspath(args.like)  # resolve before changing folder
+    os.chdir(ROOT)  # all relative paths below are relative to the project folder
 
     if args.query or args.like:
         model, proc, device = load_model()

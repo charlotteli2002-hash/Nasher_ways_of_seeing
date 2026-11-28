@@ -1,0 +1,11 @@
+{
+  "model": "facebook/dinov2-base",
+  "revision": "main",
+  "image_size": 224,
+  "pooling": "cls",
+  "normalized": true,
+  "shape": [
+    315,
+    768
+  ]
+}

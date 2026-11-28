@@ -4,7 +4,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # project folder (one level above embedding_code)
 IMAGE_DIR = ROOT / "CLIP_images"
 OUTPUT_DIR = ROOT / "hsv_output"
 

@@ -1,6 +1,6 @@
-"""Extract image embeddings from CLIP_images/ beside this script.
+"""Extract image embeddings from CLIP_images/ in the project folder.
 Install: pip install -U "transformers>=4.56" torch torchvision pillow numpy
-DINOv3 requires approved model access and: hf auth login
+Uses DINOv2 (public model, no Hugging Face login or access approval needed).
 """
 import csv
 import json
@@ -11,13 +11,14 @@ import torch.nn.functional as F
 from PIL import Image, ImageOps
 from transformers import AutoImageProcessor, AutoModel
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # project folder (one level above embedding_code)
 IMAGE_DIR = ROOT / "CLIP_images"
-OUTPUT_DIR = ROOT / "dinov3_output"
-MODEL_ID = "facebook/dinov3-vitb16-pretrain-lvd1689m"
+OUTPUT_DIR = ROOT / "dinov2_output"
+MODEL_ID = "facebook/dinov2-base"
 REVISION = "main"
 BATCH_SIZE = 8
-IMAGE_SIZE = 224
+IMAGE_SIZE = 224  # must be divisible by DINOv2 patch size (14)
+PATCH_SIZE = 14
 POOLING = "cls"  # "cls" or "mean"
 NORMALIZE = True
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
@@ -33,8 +34,8 @@ def write_csv(path, rows, columns):
 def main():
     if POOLING not in {"cls", "mean"}:
         raise ValueError("POOLING must be cls or mean")
-    if BATCH_SIZE < 1 or IMAGE_SIZE < 16 or IMAGE_SIZE % 16:
-        raise ValueError("Use a positive batch size and image size divisible by 16")
+    if BATCH_SIZE < 1 or IMAGE_SIZE < PATCH_SIZE or IMAGE_SIZE % PATCH_SIZE:
+        raise ValueError(f"Use a positive batch size and image size divisible by {PATCH_SIZE}")
     if not IMAGE_DIR.is_dir():
         raise FileNotFoundError(IMAGE_DIR)
     paths = sorted(
@@ -72,7 +73,7 @@ def main():
             if POOLING == "cls":
                 embeddings = tokens[:, 0]
             else:
-                first_patch = 1 + model.config.num_register_tokens
+                first_patch = 1 + getattr(model.config, "num_register_tokens", 0)
                 embeddings = tokens[:, first_patch:].mean(dim=1)
             if NORMALIZE:
                 embeddings = F.normalize(embeddings, p=2, dim=1)
