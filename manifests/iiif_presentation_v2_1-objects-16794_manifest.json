@@ -1,0 +1,179 @@
+{
+ "label": "Report Card from the portfolio Guerrilla Girls’ Most Wanted: 1985–2008",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2011.6.1.3"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Guerrilla Girls"
+  },
+  {
+   "label": "Title",
+   "value": "Report Card from the portfolio Guerrilla Girls’ Most Wanted: 1985–2008"
+  },
+  {
+   "label": "Date",
+   "value": "1986 (printed 2008)"
+  },
+  {
+   "label": "Medium",
+   "value": "Print on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "50"
+  },
+  {
+   "label": "State",
+   "value": "8"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 22 x 17 inches (55.9 x 43.2 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "This print, titled “Guerrilla Girls’ 1986 Report Card,” lists 17 galleries and the number of women shown during 1985-86 and 1986-87. The group leaves hand-written comments or remarks on their improvement or lack thereof over this two year period."
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1077"
+  },
+  {
+   "value": "1682533"
+  }
+ ],
+ "attribution": "© Guerrilla Girls. Courtesy www.guerrillagirls.com.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16794/report-card-from-the-portfolio-guerrilla-girls-most-wanted"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16794/report-card-from-the-portfolio-guerrilla-girls-most-wanted"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Guerrilla Girls. Courtesy www.guerrillagirls.com. Photo by Peter Paul Geoffrion.",
+     "width": 1155,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11057"
+        },
+        "format": "image/jpeg",
+        "width": 1155,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11057/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16794/canvas/11057",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16794/annotation/11057",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16794/canvas/11057",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16794/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16794/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11057"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11057/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

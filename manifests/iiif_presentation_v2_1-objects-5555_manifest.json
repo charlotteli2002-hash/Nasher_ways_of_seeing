@@ -1,0 +1,183 @@
+{
+ "label": "Those Who Fire, Those Who Run from the portfolio Boston Massacre",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1979.36.10"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Larry Rivers"
+  },
+  {
+   "label": "Title",
+   "value": "Those Who Fire, Those Who Run from the portfolio Boston Massacre"
+  },
+  {
+   "label": "Date",
+   "value": "1970"
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint with embossing and collage on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of C.N.L. Properties\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "150"
+  },
+  {
+   "label": "State",
+   "value": "103"
+  },
+  {
+   "label": "Dimensions",
+   "value": "19 x 27 inches (48.3 x 68.6 cm)\r\n"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Recognized as the “Godfather of Pop Art,” Larry Rivers often infused Pop elements into his many depictions of historical world events. This series is based on the Boston Massacre, a 1770 conflict in which British army soldiers fired muskets into a crowd of American colonists, killing five civilians. The prints’ bold, neon highlights and backgrounds contrast greatly with their violent content, creating incongruous imagery. Produced on the event’s bicentennial, this series of prints connects a seminal moment in American history with ongoing struggles for freedom within the United States, including the Civil Rights era and the Vietnam War. \r\n\r\n\r\n\r\n \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A mixed-media print is arranged across a two-page spread with a gray background and numerous outlined human silhouettes distributed throughout the composition. Along the top edge, rows of small uniformed figures stand in formation, pointing rifles at the picture plane, while the center and lower portions contain larger cutout photographic figures, including one standing figure outlined in blue and red near the center and a reclining figure outlined in bright pink near the upper right; additional embracing and seated figures appear in the lower corners. The composition combines black-and-white photographic images, hand-drawn outlines, and vivid blue, pink, and red accents."
+  },
+  {
+   "label": "Media",
+   "value": "R.2019-178"
+  },
+  {
+   "value": "1688393"
+  }
+ ],
+ "attribution": "Art © Estate of Larry Rivers/Licensed by VAGA, New York, NY",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5555/those-who-fire-those-who-run-from-the-portfolio-boston-mass"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5555/those-who-fire-those-who-run-from-the-portfolio-boston-mass"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Estate of Larry Rivers. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1058,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/31012"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1058,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/31012/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5555/canvas/31012",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5555/annotation/31012",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5555/canvas/31012",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5555/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5555/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/31012"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/31012/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

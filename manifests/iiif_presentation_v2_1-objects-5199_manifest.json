@@ -1,0 +1,721 @@
+{
+ "label": "Double-spouted vessel",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1973.1.424"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Nasca"
+  },
+  {
+   "label": "Title",
+   "value": "Double-spouted vessel"
+  },
+  {
+   "label": "Date",
+   "value": "100 BCE–100 CE"
+  },
+  {
+   "label": "Medium",
+   "value": "Ceramic"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Paul A. and Virginia Clifford Collection\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "7 1/2 inches (19.1 cm)\r\n7 1/16 x 5 11/16 inches (18 x 14.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ART OF THE AMERICAS"
+  },
+  {
+   "label": "Description",
+   "value": "Double-spout bottle. Human figure holding trophy heads.  Brown, orange, black, white, gray."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "5199_OB_01",
+    "5199_OB_08",
+    "5199_OB_06",
+    "5199_OB_02",
+    "5199_OB_05",
+    "5199_OB_04",
+    "5199_OB_07",
+    "5199_OB_03",
+    "5199_OB_09"
+   ]
+  },
+  {
+   "value": "1690086"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5199/doublespouted-vessel"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5199/doublespouted-vessel"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 900,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41658"
+        },
+        "format": "image/jpeg",
+        "width": 900,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41658/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41658",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41658",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41658",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 899,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41735"
+        },
+        "format": "image/jpeg",
+        "width": 899,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41735/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41735",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41735",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41735",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 900,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41737"
+        },
+        "format": "image/jpeg",
+        "width": 900,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41737/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41737",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41737",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41737",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 899,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41746"
+        },
+        "format": "image/jpeg",
+        "width": 899,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41746/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41746",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41746",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41746",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 899,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41749"
+        },
+        "format": "image/jpeg",
+        "width": 899,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41749/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41749",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41749",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41749",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 899,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41750"
+        },
+        "format": "image/jpeg",
+        "width": 899,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41750/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41750",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41750",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41750",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 898,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41751"
+        },
+        "format": "image/jpeg",
+        "width": 898,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41751/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41751",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41751",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41751",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Brian Quinby",
+     "width": 901,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41758"
+        },
+        "format": "image/jpeg",
+        "width": 901,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41758/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41758",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/41758",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/41758",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "5199_OB_09",
+     "width": 1200,
+     "height": 900,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/49175"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 900,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/49175/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/49175",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/annotation/49175",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/canvas/49175",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5199/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41658"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41658/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

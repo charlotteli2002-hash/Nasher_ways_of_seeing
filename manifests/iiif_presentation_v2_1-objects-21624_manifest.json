@@ -1,0 +1,167 @@
+{
+ "label": "The Fourth Estate",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2025.32.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Michael Armitage"
+  },
+  {
+   "label": "Title",
+   "value": "The Fourth Estate"
+  },
+  {
+   "label": "Date",
+   "value": "2017"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on Lubugo bark cloth"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Pamela J. Joyner and Alfred J. Giuffrida"
+  },
+  {
+   "label": "Dimensions",
+   "value": "78 7/8 × 130 1/4 × 2 inches (200.3 × 330.8 × 5.1 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "In The Fourth Estate, London-based Michael Armitage depicts his memory of returning to Nairobi, Kenya to vote in the 2017 presidential election. He attended a massive rally by the opposition party where “supporters perched in dead trees that stood above the 40,000 – 50,000 people there, many of them dressed as clowns….” Armitage translates this surreal experience into a dense crowd stretching over a hillside towards the city. Curvy purple branches, thick yellow-gray clouds, and banners for a fictional frog-candidate transform the memory into an absurd, dream-like meditation on people and their leaders.\r\n\r\nArmitage makes his paintings in London from drawings he sketches while visiting Nairobi. He paints his subjects, inspired by historical and current news media, as well as his own memories of Kenya, on lubugo, a tree bark cloth from Uganda, which borders Kenya to the west. The rough bark is beaten and stretched to form a canvas that gives texture and movement to the image. Used for centuries by the Buganda peoples to wrap the bodies of the dead, the lubugo ties Armitage’s work to a long history of East African labor and production while also binding it to contemporary people, places, and events of the region. \r\n"
+  },
+  {
+   "label": "Media",
+   "value": "L_7_2018_1_v2_1500"
+  },
+  {
+   "value": "1688331"
+  }
+ ],
+ "attribution": "© Michael Armitage",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/21624/the-fourth-estate"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/21624/the-fourth-estate"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Michael Armitage. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 908,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30730"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 908,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30730/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21624/canvas/30730",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21624/annotation/30730",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21624/canvas/30730",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21624/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21624/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30730"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30730/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

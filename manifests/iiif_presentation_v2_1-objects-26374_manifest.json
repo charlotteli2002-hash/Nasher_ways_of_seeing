@@ -1,0 +1,444 @@
+{
+ "label": "Po’pay Onyx",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2026.2.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Virgil Ortiz"
+  },
+  {
+   "label": "Title",
+   "value": "Po’pay Onyx"
+  },
+  {
+   "label": "Date",
+   "value": "2021"
+  },
+  {
+   "label": "Medium",
+   "value": "High fire clay and glazes"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase and partial gift of Michael Carroll (’88) and Tonya Turner Carroll, Santa Fe, NM"
+  },
+  {
+   "label": "Dimensions",
+   "value": "19 × 12 × 17 inches (48.26 × 30.48 × 43.18 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RECENT ACQUISITIONS"
+   ]
+  },
+  {
+   "label": "Media",
+   "value": [
+    "26374_OB_02",
+    "26374_OB_03",
+    "26374_OB_04",
+    "26374_OB_05",
+    "26374_OB_06"
+   ]
+  },
+  {
+   "value": "1692679"
+  }
+ ],
+ "attribution": "© Virgil Ortiz",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26374/popay-onyx"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26374/popay-onyx"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Virgil Ortiz. Image courtesy Turner Carroll Gallery.",
+     "width": 940,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58797"
+        },
+        "format": "image/jpeg",
+        "width": 940,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58797/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58797",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/annotation/58797",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58797",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Virgil Ortiz. Image courtesy Turner Carroll Gallery.",
+     "width": 947,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58798"
+        },
+        "format": "image/jpeg",
+        "width": 947,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58798/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58798",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/annotation/58798",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58798",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Virgil Ortiz. Image courtesy Turner Carroll Gallery.",
+     "width": 941,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58799"
+        },
+        "format": "image/jpeg",
+        "width": 941,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58799/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58799",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/annotation/58799",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58799",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Virgil Ortiz. Image courtesy Turner Carroll Gallery.",
+     "width": 943,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58800"
+        },
+        "format": "image/jpeg",
+        "width": 943,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58800/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58800",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/annotation/58800",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58800",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Virgil Ortiz. Image courtesy Turner Carroll Gallery.",
+     "width": 939,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58801"
+        },
+        "format": "image/jpeg",
+        "width": 939,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58801/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58801",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/annotation/58801",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/canvas/58801",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26374/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58797"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58797/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

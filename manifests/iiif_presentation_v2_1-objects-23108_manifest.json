@@ -1,0 +1,172 @@
+{
+ "label": "Slum room with pigeon near Lima, Peru",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2018.21.88"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Ken Heyman"
+  },
+  {
+   "label": "Title",
+   "value": "Slum room with pigeon near Lima, Peru"
+  },
+  {
+   "label": "Date",
+   "value": "1962"
+  },
+  {
+   "label": "Medium",
+   "value": "Vintage gelatin silver print"
+  },
+  {
+   "label": "Classifications",
+   "value": "Photograph"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Charles (A.B. ’84) and Linda Googe"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Overall: 6 ¾ x 9 ¼ inches (17.145 x 23.495 cm.)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "PHOTOGRAPHY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "A black and white photograph of a woman, a young boy and a young girl, all of medium skin tone, seated on a bed in front of walls covered in newspapers and calendars. A blurry white pigeon, facing west with wings extended flies in front of the camera, partially obscuring the women and young boy."
+  },
+  {
+   "label": "Media",
+   "value": "23108_OB_02_CROP"
+  },
+  {
+   "value": "1690866"
+  }
+ ],
+ "attribution": "© Ken Heyman Estate",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23108/slum-room-with-pigeon-near-lima-peru"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23108/slum-room-with-pigeon-near-lima-peru"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "23108_OB_02_CROP",
+     "width": 1200,
+     "height": 899,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/43878"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 899,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/43878/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23108/canvas/43878",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23108/annotation/43878",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23108/canvas/43878",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23108/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23108/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/43878"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/43878/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

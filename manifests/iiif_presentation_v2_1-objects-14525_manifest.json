@@ -1,0 +1,167 @@
+{
+ "label": "Black-figure oinochoe",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "DCC1966.7"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Athenian"
+  },
+  {
+   "label": "Title",
+   "value": "Black-figure oinochoe"
+  },
+  {
+   "label": "Date",
+   "value": "late 6th–early 5th century BCE"
+  },
+  {
+   "label": "Medium",
+   "value": "Ceramic"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Duke Classical Collection\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "8 15/16 x 5 1/8 x 5 1/8 inches (22.7 x 13 x 13 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ANTIQUITIES"
+  },
+  {
+   "label": "Description",
+   "value": "Red Line Painter(?)"
+  },
+  {
+   "label": "Media",
+   "value": "14525_OB_08"
+  },
+  {
+   "value": "1692688"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14525/blackfigure-oinochoe"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14525/blackfigure-oinochoe"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "14525_OB_08",
+     "width": 801,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58868"
+        },
+        "format": "image/jpeg",
+        "width": 801,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58868/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14525/canvas/58868",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14525/annotation/58868",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14525/canvas/58868",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14525/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14525/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58868"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58868/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "label": "In Institution and Trusts there is no place for bureaucratic procrastinators!",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1995.11.12.B"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Artist Unknown"
+  },
+  {
+   "label": "Title",
+   "value": "In Institution and Trusts there is no place for bureaucratic procrastinators!"
+  },
+  {
+   "label": "Date",
+   "value": "1930"
+  },
+  {
+   "label": "Medium",
+   "value": "Lithograph on paper, mounted on linen"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Richard Segal\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "10 1/8 x 14 inches (25.7 x 35.6 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Description",
+   "value": "Three anthropomorphised furniture items, walk from west to east. The western-most figure has features of a tall chair, the middle figure appears to be a woman combined with a desk and a typewriter, and the eastern-most figure embodies the features of a long desk with papers and a telephone on top. Behind the figures stands a man wearing an apron. He gestures to the east of the piece with his arms. On the pink background, there is also some black, Russian text."
+  },
+  {
+   "label": "Media",
+   "value": "R.2016-622"
+  },
+  {
+   "value": "1687239"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/20704/in-institution-and-trusts-there-is-no-place-for-bureaucratic"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/20704/in-institution-and-trusts-there-is-no-place-for-bureaucratic"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1500,
+     "height": 1095,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26839"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1095,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26839/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20704/canvas/26839",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20704/annotation/26839",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20704/canvas/26839",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20704/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20704/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26839"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26839/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "label": "LATINO/A AMERICA",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2021.31.1.3"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pedro Lasch"
+  },
+  {
+   "label": "Title",
+   "value": "LATINO/A AMERICA"
+  },
+  {
+   "label": "Date",
+   "value": "2003/2020"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media installation"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchsae"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Top half: 15 1/2 × 26 inches (39.37 × 66.04 cm)\r\nBottom half: 26 1/2 × 29 3/4 inches (67.31 × 75.57 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "Roselia (México) cruzó 3 veces\r\n…No sabes qué es más doloroso, si los pies hinchados que van a explotar o lo que sientes adentro…pero a mí me da más coraje mi país…después de ocho días caminando en el desierto la señora que parecía dormida, resultó estar muerta, con su bebé en brazos…\r\nRoselia (Mexico) crossed 3 times\r\n…You don’t know anymore what is more painful, the swollen feet about to burst, or what you feel inside…but I am more enraged by my own country…after eight days of walking in the desert the woman who appeared to be sleeping turned out to be dead, her baby in her arms…"
+  },
+  {
+   "label": "Media",
+   "value": "24778_OB_01"
+  },
+  {
+   "value": "1691450"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24778/latinoa-america"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24778/latinoa-america"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 582,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46099"
+        },
+        "format": "image/jpeg",
+        "width": 582,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46099/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24778/canvas/46099",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24778/annotation/46099",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24778/canvas/46099",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24778/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24778/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46099"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46099/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

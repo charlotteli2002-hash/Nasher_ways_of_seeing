@@ -1,0 +1,178 @@
+{
+ "label": "Le Grand Paysan",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2001.16.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Aimé-Jules Dalou"
+  },
+  {
+   "label": "Title",
+   "value": "Le Grand Paysan"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1897–1902 (cast c. 1903–1920)"
+  },
+  {
+   "label": "Medium",
+   "value": "Bronze"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "30 1/2 x 9 x 8 7/8 inches (77.5 x 22.9 x 22.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Purchased June 11, 2001 through (Sotheby's, London, lot 245) by Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "Aimé-Jules Dalou\r\nFrench, 1838-1902\r\nLe Grand Paysan (The Large Peasant), modeled 1897-1902 \r\nBronze cast by Susse frères, ca. 1903-1920\r\nCollection of the Nasher Museum of Art at Duke University\r\n2001.16.1\r\n\r\n\r\nAimé-Jules Dalou, concerned with the plight of ordinary workers in France, designed this figure for his great Monument to Labor, begun in 1889 and still unfinished at his death in 1902. He made a number of clay sketches of industrial and agricultural workers, based on first-hand studies of laborers at sites such as Grenouvilliers, outside Paris, made in 1894. The sympathetic and heroic portrayal of a peasant rolling up his sleeves recalls similar depictions by other nineteenth-century French painters such as Courbet, Millet, and Pissarro. Dalou's original 1897 terracotta sketch for the Large Peasant is today at the Musée du Petit Palais in Paris, as is a plaster model made in 1898-99. In 1899 Dalou signed a contract with the Susse Foundry in Paris, granting them exclusive rights to cast bronzes after his work. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Figure of peasant rolling up his sleeve."
+  },
+  {
+   "label": "Media",
+   "value": "R.2015-268"
+  },
+  {
+   "value": "1686829"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10573/le-grand-paysan"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10573/le-grand-paysan"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 999,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25348"
+        },
+        "format": "image/jpeg",
+        "width": 999,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25348/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10573/canvas/25348",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10573/annotation/25348",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10573/canvas/25348",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10573/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10573/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25348"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25348/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

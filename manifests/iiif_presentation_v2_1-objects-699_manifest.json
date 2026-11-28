@@ -1,0 +1,171 @@
+{
+ "label": "Lidded box",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1975.28.8"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Kuba peoples (Democratic Republic of the Congo)"
+  },
+  {
+   "label": "Title",
+   "value": "Lidded box"
+  },
+  {
+   "label": "Date",
+   "value": "19th century–20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood, metal, and camwood powder"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mr. and Mrs. Robert B. Keating\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "A: 5 1/2 x 6 1/8 inches (14 x 15.6 cm)\r\nB: 3 1/4 x 5 1/2 inches (8.3 x 14 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Ornately carved wooden containers such as this one were kept to store costume accessories and items used for personal care. The pigments on the interior of the box indicate it was used to hold tool, a red paste that both men and women applied to the skin as a cosmetic. The intricate patterns that cover the surface of this box imitate the geometric motifs embroidered on raffia cloths that are associated with prestige and power."
+  },
+  {
+   "label": "Description",
+   "value": "Cup container, round with cover and one lug handle, incised"
+  },
+  {
+   "label": "Media",
+   "value": "1975_28_8_v1"
+  },
+  {
+   "value": "1683308"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/699/lidded-box"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/699/lidded-box"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "1975_28_8_v1",
+     "width": 243,
+     "height": 313,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13628"
+        },
+        "format": "image/jpeg",
+        "width": 243,
+        "height": 313,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13628/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-699/canvas/13628",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-699/annotation/13628",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-699/canvas/13628",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-699/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-699/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13628"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13628/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "label": "Double Headrest",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1977.35.7"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Kuba peoples (Democratic Republic of the Congo)"
+  },
+  {
+   "label": "Title",
+   "value": "Double Headrest"
+  },
+  {
+   "label": "Date",
+   "value": "20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood and fiber"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mr. and Mrs. Lee Bronson\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "15 x 6 1/2 x 3 inches (38.1 x 16.5 x 7.6 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Headrests were made to rest and sleep, and often functioned to protect an elaborate hairstyle. The rich, dark patina comes from being stored during the day in the rafters above the smoke of the cooking fire, from the hair oil rubbing on the wood at night, and from the owner’s repeated handling while carrying the object from place to place. \r\n\r\nThis unusual double headrest would probably have served only one person, but alludes through its duality to the presence of the ancestors who always occupy a place of honor at one’s side. The incised pattern decorations are reminiscent of those found on \tembroidered cut-pile raffia textiles. Like the imbalanced pattern found on either end of this headrest, the orderly repetition of Kuba \ttextile motifs are often interrupted by unexpected shifts and asymmetry.\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "double neckrest; elaborately painted in palm oils."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2011-7795",
+    "R.2011-7796"
+   ]
+  },
+  {
+   "value": "1681866"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8503/double-headrest"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8503/double-headrest"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-7795",
+     "width": 2000,
+     "height": 1082,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8716"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1082,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8716/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/canvas/8716",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/annotation/8716",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/canvas/8716",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "R.2011-7796",
+     "width": 2000,
+     "height": 1081,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8717"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1081,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8717/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/canvas/8717",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/annotation/8717",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/canvas/8717",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8503/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8717"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8717/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

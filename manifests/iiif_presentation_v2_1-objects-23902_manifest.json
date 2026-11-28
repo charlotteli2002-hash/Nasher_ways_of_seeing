@@ -1,0 +1,171 @@
+{
+ "label": "Indian and Storefront",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2020.4.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Fritz Scholder"
+  },
+  {
+   "label": "Title",
+   "value": "Indian and Storefront"
+  },
+  {
+   "label": "Date",
+   "value": "1974"
+  },
+  {
+   "label": "Medium",
+   "value": "Acrylic on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of the William R. Kenan, Jr. Charitable Trust to the Ackland Art Museum and the Nasher Museum of Art at Duke University"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sight: 30 × 40 inches (76.2 × 101.6 cm)\r\nFrame: 32 1/4 × 42 1/2 × 2 inches (81.92 × 107.95 × 5.08 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ART OF THE UNITED STATES"
+  },
+  {
+   "label": "Provenance",
+   "value": "Donor acquired work directly from LewAllen Galleries, Santa Fe, New Mexico (2020). LewAllen Galleries acquired work from the artist’s estate."
+  },
+  {
+   "label": "Description",
+   "value": "A painting portrays a figure wearing a bold yellow shirt with vertical pink stripes and two breast pockets against a dark background. The subject's face is rendered in deep purple tones, creating a stark contrast with the vibrant shirt. At the bottom of the composition, a blue belt with a white buckle is visible, while the letters \"RKS\" appear in yellow at the top left corner, contrasted against a predominantly dark background."
+  },
+  {
+   "label": "Media",
+   "value": "23902_OB_02_CROP"
+  },
+  {
+   "value": "1689641"
+  }
+ ],
+ "attribution": "© Estate of Fritz Scholder",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23902/indian-and-storefront"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23902/indian-and-storefront"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Estate of Fritz Scholder",
+     "width": 1200,
+     "height": 903,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/36714"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 903,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/36714/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23902/canvas/36714",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23902/annotation/36714",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23902/canvas/36714",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23902/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23902/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/36714"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/36714/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

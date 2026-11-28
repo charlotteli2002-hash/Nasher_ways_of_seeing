@@ -1,0 +1,171 @@
+{
+ "label": "Untitled",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1976.21.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Charles Fernando"
+  },
+  {
+   "label": "Title",
+   "value": "Untitled"
+  },
+  {
+   "label": "Date",
+   "value": "mid-20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of I. L. Kenen in memory of Dr. Mortimer Taube\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "23 x 36 inches (58.4 x 91.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Provenance",
+   "value": "Acquired in 1962 while at the National Gallery, Salisbury, Rhodesia [now National Gallery of Zimbabe, in Harare, Zimbabwe], by Mr. I. L. Kenen, Washington, DC. Donated to the Duke University Museum of Art  {now the Nasher Museum of art at Duke University."
+  },
+  {
+   "label": "Description",
+   "value": "Abstract, geometric, linear, green, yellow, red and black."
+  },
+  {
+   "label": "Media",
+   "value": "8540_02"
+  },
+  {
+   "value": "1690073"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8540/untitled"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8540/untitled"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "8540_02",
+     "width": 1200,
+     "height": 761,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41230"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 761,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41230/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8540/canvas/41230",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8540/annotation/41230",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8540/canvas/41230",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8540/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8540/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41230"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41230/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

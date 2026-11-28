@@ -1,0 +1,318 @@
+{
+ "label": "Madonna of Humility",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1998.22.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Florentine"
+  },
+  {
+   "label": "Title",
+   "value": "Madonna of Humility"
+  },
+  {
+   "label": "Date",
+   "value": "1390–1420"
+  },
+  {
+   "label": "Medium",
+   "value": "Tempera and gold leaf on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift in honor of Marilyn M. Segal by Her Family"
+  },
+  {
+   "label": "Dimensions",
+   "value": "12 5/8 x 8 5/8 inches (32.1 x 21.9 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Purchased circa 1850 through (probably Christie's) by Elizabeth Stainton, Esq.; by bequest to her heirs. Richard D. Segal; gift 1998 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "The Madonna of Humility is a painting type that emerged in Avignon (in present-day France) and throughout the Italian peninsula as early as the 1340s. Though many variations exist, this example shows the Virgin Mary seated on the ground with the Christ Child in her lap, his hand raised in a gesture of blessing. The Virgin’s humble position emphasizes her role as a compassionate and maternal intercessor for all who pray to Christ. With the emphasis by certain religious orders on cults dedicated to Mary and saints during the Medieval and early Renaissance periods, images such as this were prolific. The panel’s small, portable size indicates that it would have been used for private devotion within a chapel or home.\r\n\r\nIn the painting’s top corners, miniature images of archangel Gabriel (left) and the Virgin Mary (right) reference the Annunciation, when Gabriel announced to Mary that she would give birth to Christ. A low architectural relief separates this foreshadowing scene from the central image, providing a sense of spatial and chronological distance. Painted in tempera (pigment and egg yolk), this image is an example of the early Renaissance shift towards the depiction of more life-like human forms through the use of modeling and shading. The gold background, creating a heavenly atmosphere for the religious subject, would fall out of use by the late 1400s as artists began to favor more realistic representations of the natural world."
+  },
+  {
+   "label": "Description",
+   "value": "Madonna of Humility (possibly by Agnolo Gaddi or Lorenzo Monaco, see file for information on these artists.)"
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2013-442",
+    "4932_OB_05",
+    "4932_OB_06"
+   ]
+  },
+  {
+   "value": "1685401"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4932/madonna-of-humility"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4932/madonna-of-humility"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1108,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19955"
+        },
+        "format": "image/jpeg",
+        "width": 1108,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19955/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/19955",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/annotation/19955",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/19955",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "4932_OB_05",
+     "width": 900,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47095"
+        },
+        "format": "image/jpeg",
+        "width": 900,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47095/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/47095",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/annotation/47095",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/47095",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "4932_OB_06",
+     "width": 1200,
+     "height": 900,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47096"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 900,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47096/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/47096",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/annotation/47096",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/canvas/47096",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4932/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19955"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19955/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

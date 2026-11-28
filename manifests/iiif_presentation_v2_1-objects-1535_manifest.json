@@ -1,0 +1,178 @@
+{
+ "label": "Feast of Herod",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1998.22.9"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Studio of Peter Paul Rubens"
+  },
+  {
+   "label": "Title",
+   "value": "Feast of Herod"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1635"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift in honor of Marilyn M. Segal by her children"
+  },
+  {
+   "label": "Dimensions",
+   "value": "28 1/4 x 41 3/4 inches (71.8 x 106 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Possibly Joachim van Sandrart [1606-1688]; possibly by inheritance through his family until 1885. Herman Linde [d. 1909] by 1886. Sir William van Horne [1843-1915], Montreal, by 1910. Purchased April 5, 1990 through (Sotheby's New York, lot 251) by Richard D. Segal; gift 1998 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "This painting presents part of a story in the New Testament in the Bible about the death of Saint John the Baptist (Mark 6:21-29). At King Herod’s birthday banquet, Salome, the daughter of his wife Herodias, danced for the king. Salome was so pleasing to the king that he swore to grant her whatever she wished. Her mother told her to ask for the head of John the Baptist, who had publically denounced her marriage to Herod as unlawful, since she previously had been married to the king’s brother. In the scene depicted here, King Herod is seated at the far right, and Salome stands before him in a red dress, uncovering a platter that holds John the Baptist’s head. \r\n\r\nSlightly left of the painting’s center stands a Black man, holding a bowl of fruit high above his shoulder. The man’s actions, dress, and strong forearms indicate his role as an enslaved person or servant to King Herod. Images of Black people in Netherlandish art of this period gradually increased as their actual presence within the territory grew. Though slavery in much of the Netherlands was illegal, Africans were still owned by white masters. Depictions of Black people in religious paintings of this period often presented the figures as types, symbolic of the colonizing spread of Christianity into Africa and throughout Asia and the Americas. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "The painting depicts a lively scene inside a banquet hall with multiple figures engaged in activities such as eating, drinking, and conversing. The central area features a long table around which most figures are gathered, some seated and others standing or leaning. In the foreground on the east, a woman in red clothing holds a serving platter with a severed head on it to a man at the head of the table. The background includes architectural elements like arches and columns."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-4202"
+  },
+  {
+   "value": "1681017"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1535/feast-of-herod"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1535/feast-of-herod"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 2000,
+     "height": 1390,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5045"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1390,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5045/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1535/canvas/5045",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1535/annotation/5045",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1535/canvas/5045",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1535/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1535/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5045"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5045/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

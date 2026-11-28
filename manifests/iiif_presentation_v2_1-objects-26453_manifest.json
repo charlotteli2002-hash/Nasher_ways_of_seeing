@@ -1,0 +1,171 @@
+{
+ "label": "Untitled: Architecture, Furnishings, Home Accents, and a Grandfather Clock",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2025.18.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Minda Hess"
+  },
+  {
+   "label": "Title",
+   "value": "Untitled: Architecture, Furnishings, Home Accents, and a Grandfather Clock"
+  },
+  {
+   "label": "Date",
+   "value": "1981"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil, acrylic, pencil, fabric, and thread on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Douglas and Linda Lamm"
+  },
+  {
+   "label": "Dimensions",
+   "value": "52 × 41 × 1 1/4 inches (132.08 × 104.14 × 3.18 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RECENT ACQUISITIONS",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Minda Hess was a neighbor and friend of Doug's mother Charlotte Lamm. Charlotte bought pieces of art from Minda in Baltimore and in Palm Beach. This piece was from Charlotte's apartment that we inherited."
+  },
+  {
+   "label": "Media",
+   "value": "26453_OB_02"
+  },
+  {
+   "value": "1692722"
+  }
+ ],
+ "attribution": "In Copyright - Rights-holder(s) Unlocatable or Unidentifiable",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26453/untitled-architecture-furnishings-home-accents-and-a-gra"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26453/untitled-architecture-furnishings-home-accents-and-a-gra"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "In Copyright - Rights-holder(s) Unlocatable or Unidentifiable. Photo by Brian Quinby.",
+     "width": 982,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58995"
+        },
+        "format": "image/jpeg",
+        "width": 982,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58995/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26453/canvas/58995",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26453/annotation/58995",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26453/canvas/58995",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26453/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26453/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58995"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/58995/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

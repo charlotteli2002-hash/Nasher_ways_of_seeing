@@ -1,0 +1,183 @@
+{
+ "label": "Black and White, Brothers Forever",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1997.5.1.6"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Vitaly Komar"
+  },
+  {
+   "label": "Title",
+   "value": "Black and White, Brothers Forever"
+  },
+  {
+   "label": "Date",
+   "value": "1980"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset photolithograph on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "10"
+  },
+  {
+   "label": "State",
+   "value": "5"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 24 × 20 inches (60.96 × 50.8 cm)\r\nImage: 24 × 16 1/2 inches (60.96 × 41.91 cm)\r\nMat: 28 × 22 inches (71.12 × 55.88 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Ronald Feldman Fine Arts, Inc."
+  },
+  {
+   "label": "Description",
+   "value": "Two men in suits (one Black, one white) stand side by side, against a red background. Above them is an illustration of the Liberty Bell with American flag motifs and a bust of Abraham Lincoln. The text at the bottom reads: \"BLACK & WHITE BROTHERS FOREVER.\""
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1162"
+  },
+  {
+   "value": "1682571"
+  }
+ ],
+ "attribution": "© Vitaly Komar and Alex Melamid",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2354/black-and-white-brothers-forever"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2354/black-and-white-brothers-forever"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Vitaly Komar and Alex Melamid. Photo by Peter Paul Geoffrion.",
+     "width": 1027,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11142"
+        },
+        "format": "image/jpeg",
+        "width": 1027,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11142/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2354/canvas/11142",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2354/annotation/11142",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2354/canvas/11142",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2354/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2354/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11142"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11142/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

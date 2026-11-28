@@ -1,0 +1,175 @@
+{
+ "label": "Final: City of Burbank, California, Annual Budget 1968-1969 from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1999.7.1.DD"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "R.B. Kitaj"
+  },
+  {
+   "label": "Title",
+   "value": "Final: City of Burbank, California, Annual Budget 1968-1969 from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part"
+  },
+  {
+   "label": "Date",
+   "value": "1969"
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Robert Anthoine\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 19 1/2 x 15 inches (49.5 x 38.1 cm)\r\nSheet: 30 7/8 x 22 1/2 inches (78.4 x 57.2 cm)\r\nMat: 34 x 26 inches (86.4 x 66 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "American-born and British-based artist R. B. Kitaj began to work in screenprinting at Kelpra Studio in the mid-1960s. He was immensely prolific, collaborating on over sixty-five single prints and four major suites, including this series, In Our Time. For these prints, Kitaj selected books from his personal library to reproduce in order to explore the visual qualities of their covers, as well as the personal implications of their content. Kitaj was an avid reader and the covers, transferred through the process of photoscreenprinting, are reproduced in thorough detail, revealing their texture and wear as three-dimensional objects handled over time. Inspired by critical theorist Walter Benjamin’s 1931 essay “Unpacking My Library: A Talk about Book Collecting,” translated into English in 1968, Kitaj pursued his cultural and artistic identity through subjects as varied as history, film, literature, Jewish identity, and politics. Disassociated from their normal use, the books function here as aesthetic curiosities and provide a complex portrait of Kitaj as an artist and book collector."
+  },
+  {
+   "label": "Description",
+   "value": "A black and white drawing shows a family with a father in a suit, a mother in a dress, a daughter kneeling by their feet, and a son holding a ball. A uniformed police officer on a motorcycle speaks with two small children in the background to the right of the family. A firetruck is visible to their left. Text above the family’s heads reads “Final City of Burbank California Annual Budget 1968 • 1969.” The left side of the book cover is crenulated, as if torn off of a spiral binding."
+  },
+  {
+   "label": "Media",
+   "value": "R.2016-607"
+  },
+  {
+   "value": "1687227"
+  }
+ ],
+ "attribution": "©The Estate of R.B. Kitaj",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14971/final-city-of-burbank-california-annual-budget-19681969"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14971/final-city-of-burbank-california-annual-budget-19681969"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Estate of R.B. Kitaj, Marlborough Gallery, New York. Photo by Peter Paul Geoffrion.",
+     "width": 1108,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26737"
+        },
+        "format": "image/jpeg",
+        "width": 1108,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26737/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14971/canvas/26737",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14971/annotation/26737",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14971/canvas/26737",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14971/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14971/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26737"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26737/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

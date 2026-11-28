@@ -1,0 +1,246 @@
+{
+ "label": "Virgin and Child with Saints Elizabeth, Lucy, the Child Baptist, Peter and Catherine",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1991.7.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Bonifacio de' Pitati and Workshop"
+  },
+  {
+   "label": "Title",
+   "value": "Virgin and Child with Saints Elizabeth, Lucy, the Child Baptist, Peter and Catherine"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1545"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Anonymous gift\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "44 x 68 inches (111.8 x 172.7 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "EUROPEAN"
+  },
+  {
+   "label": "Provenance",
+   "value": "Capello Collection, Venice; purchased through (William Buchanan) by Sir George Lindsay Holford; purchased July 15, 1927 through (Christie, Manson & Woods) by anonymous family; by inheritance through family; anonymous gift 1991 to Nasher Museum of Art at Duke University, formerly Duke University Museum of Art."
+  },
+  {
+   "label": "Label Text",
+   "value": "This image depicts a sacra conversazione, or holy conversation, a painting type popular in Italy during the 1400s and 1500s that portrays the Virgin and Christ Child flanked on either side by saints. While the saints vary from painting to painting, they are generally shown holding their identifying attributes. In this painting we find, from left to right: Saint Elizabeth with a book; Saint Lucy with her eyes in a dish; a young Saint John the Baptist embracing Christ, seated on the lap of the Virgin Mary; Saint Peter with keys; and Saint Catherine with a broken wheel. As is typical of sacra conversazione paintings, the figures share expressions conveying awe, reverence, and peaceful contemplation. Their “conversation” is spiritual, and one in which the viewer is invited to participate. The figures’ soft, warmly colored garments, their open arrangement and balanced placement within the space, and the serene landscape in the background all contribute to a calm, welcoming atmosphere conducive to personal meditation on Christ, placed in the center of the canvas. As the saints depicted here did not all live at the same time or in the same place, the painting offers a spiritual experience transcending temporal and geographical boundaries.  \r\n \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "An oil painting depicts a group of people arranged around a seated woman holding a child at the center. Figures flank both sides, including a child embracing the central child and two seated figures at the west, or left, side; columns and a landscape appear behind the group. Warmly colored garments in red, blue, green, and gold create a balanced arrangement around the central figures."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2012-184",
+    "R.2012-1280"
+   ]
+  },
+  {
+   "value": "1682618"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1215/virgin-and-child-with-saints-elizabeth-lucy-the-child-bapt"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1215/virgin-and-child-with-saints-elizabeth-lucy-the-child-bapt"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2012-184",
+     "width": 1208,
+     "height": 788,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10140"
+        },
+        "format": "image/jpeg",
+        "width": 1208,
+        "height": 788,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10140/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/canvas/10140",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/annotation/10140",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/canvas/10140",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1500,
+     "height": 973,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11262"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 973,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11262/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/canvas/11262",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/annotation/11262",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/canvas/11262",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1215/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11262"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11262/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

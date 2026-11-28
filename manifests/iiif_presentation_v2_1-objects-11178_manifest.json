@@ -1,0 +1,242 @@
+{
+ "label": "Door from a chief's house",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2002.11.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Areogun of Osi-Ilorin"
+  },
+  {
+   "label": "Title",
+   "value": "Door from a chief's house"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1920"
+  },
+  {
+   "label": "Medium",
+   "value": "Pigment on wood"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Dimensions",
+   "value": "66 x 30 x 2 3/4 inches (167.6 x 76.2 x 7 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "The artist, one of the most famous of the Yoruba Osi masters, was a prolific carver of doors, house posts, bowls and masks seen in shrines and chiefs' houses around Osi-Ilorin, in southwest Nigeria. This door is typical of Areogun's distinctive style, including multiple low-relief figures arranged in an orderly, tight composition. The layering of horizontal bands to display the actions of a wide variety of people is common to his work. Depicted from top to bottom are a chief seated on a stool, a colonial district officer on a bicycle, a warrior/hunter equestrian figure, and a priest with chicken and medicine, among others. Other works by Areogun are in the collections of the Smithsonian National Museum of African Art, UCLA's Fowler Museum of Cultural History, and the Yale University Art Gallery. \r\n\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Wood door from chief's house, painted with red, green, and yellow pigments.\r\n\r\n"
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2015-196",
+    "2002_11_1_v03_1558fnl_1500"
+   ]
+  },
+  {
+   "value": "1686812"
+  }
+ ],
+ "attribution": "© Arowogun d'Osi-Ilorin Estate",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11178/door-from-a-chiefs-house"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11178/door-from-a-chiefs-house"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2015-196",
+     "width": 1034,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25270"
+        },
+        "format": "image/jpeg",
+        "width": 1034,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25270/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/canvas/25270",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/annotation/25270",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/canvas/25270",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1215,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/45397"
+        },
+        "format": "image/jpeg",
+        "width": 1215,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/45397/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/canvas/45397",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/annotation/45397",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/canvas/45397",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11178/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25270"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25270/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

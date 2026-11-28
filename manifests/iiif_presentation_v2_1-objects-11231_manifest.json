@@ -1,0 +1,242 @@
+{
+ "label": "Apostle",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1966.149.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "French (Sarlat, Périgord)"
+  },
+  {
+   "label": "Title",
+   "value": "Apostle"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1125–1150"
+  },
+  {
+   "label": "Medium",
+   "value": "Limestone"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Brummer Collection\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "33 1/4 x 11 3/4 inches (84.5 x 29.8 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MEDIEVAL"
+  },
+  {
+   "label": "Label Text",
+   "value": "This sculpture depicts one of the twelve disciples of Christ, known as the Apostles. It is one of a group of four from the museum's collection. All display similar pearly halos, striated hair and beards, and stylized garments with fluttering hems. In their original presentation on the front of a church, they would have been part of a sculptural program depicting the miraculous Ascension of Christ to Heaven.  Some hold identifying attributes such as a book or scroll, while others gesture and grasp their hands in awestruck wonder. Compositions of this sort can still be found on exterior portals of churches in south central France. \r\n\r\nThe Nasher Museum owns four reliefs from the same church façade. Five other reliefs from this original group of twelve are divided among other museums. The rarity of such Romanesque sculptures in America and the variety of other Romanesque and Gothic artworks in the Nasher Museum’s collection, only a sample of which can be displayed in this gallery, make Duke University’s one of the best university collections of medieval art in the country.\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "One set of four reliefs of Apostles.  Carved in the round, feet on sloping edge, halo with pearled border, holding a scroll, probably from Ascension tympanum."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2011-5181",
+    "11231_OB_02"
+   ]
+  },
+  {
+   "value": "1691619"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11231/apostle"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11231/apostle"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-5181",
+     "width": 1301,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6057"
+        },
+        "format": "image/jpeg",
+        "width": 1301,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6057/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/canvas/6057",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/annotation/6057",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/canvas/6057",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "11231_OB_02",
+     "width": 753,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46819"
+        },
+        "format": "image/jpeg",
+        "width": 753,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46819/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/canvas/46819",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/annotation/46819",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/canvas/46819",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11231/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46819"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46819/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

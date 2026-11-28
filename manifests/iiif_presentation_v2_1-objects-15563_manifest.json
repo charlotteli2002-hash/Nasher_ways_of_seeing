@@ -1,0 +1,171 @@
+{
+ "label": "Miniature mask (maa)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "L.2.1974.10"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Mano peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Miniature mask (maa)"
+  },
+  {
+   "label": "Date",
+   "value": "19th century–20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "George Way Harley Memorial Collection, Duke University"
+  },
+  {
+   "label": "Dimensions",
+   "value": "4 1/2 x 2 3/4 x 1 3/16 inches (11.5 x 7 x 3 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Known as maa, small masks such as this sometimes served as emblems of membership in men’s “secret” associations. The masks were kept hidden from view, where women and uninitiated boys were not allowed to see them. The spirit of the mask was activated and paid tribute to by “feeding” it with raw or prepared food, beverages, tobacco, chewed kola nuts, palm oil, and the blood of sacrificed animals. The thickly encrusted patina that nearly obscures the entire original form of this mask represents the accumulation of many years of libation and offerings."
+  },
+  {
+   "label": "Description",
+   "value": "Miniature Mask, A má, replica of Earth-Mother type with hole at top for aloop to be worn over the shoulder, the mask hidden in the Axilla. Worn by the messenger, or \"speaker\" in the name of the priest of the mask. Male use."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-8278"
+  },
+  {
+   "value": "1681992"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15563/miniature-mask-maa"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15563/miniature-mask-maa"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-8278",
+     "width": 1273,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9216"
+        },
+        "format": "image/jpeg",
+        "width": 1273,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9216/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15563/canvas/9216",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15563/annotation/9216",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15563/canvas/9216",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15563/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15563/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9216"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9216/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "label": "Towards a Better Life from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1999.7.1.RR"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "R.B. Kitaj"
+  },
+  {
+   "label": "Title",
+   "value": "Towards a Better Life from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part"
+  },
+  {
+   "label": "Date",
+   "value": "1969"
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Robert Anthoine\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 17 3/4 x 14 3/4 inches (45.1 x 37.5 cm)\r\nSheet: 30 1/2 x 22 3/4 inches (77.5 x 57.8 cm)\r\nMat: 34 x 26 inches (86.4 x 66 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "American-born and British-based artist R. B. Kitaj began to work in screenprinting at Kelpra Studio in the mid-1960s. He was immensely prolific, collaborating on over sixty-five single prints and four major suites, including this series, In Our Time. For these prints, Kitaj selected books from his personal library to reproduce in order to explore the visual qualities of their covers, as well as the personal implications of their content. Kitaj was an avid reader and the covers, transferred through the process of photoscreenprinting, are reproduced in thorough detail, revealing their texture and wear as three-dimensional objects handled over time. Inspired by critical theorist Walter Benjamin’s 1931 essay “Unpacking My Library: A Talk about Book Collecting,” translated into English in 1968, Kitaj pursued his cultural and artistic identity through subjects as varied as history, film, literature, Jewish identity, and politics. Disassociated from their normal use, the books function here as aesthetic curiosities and provide a complex portrait of Kitaj as an artist and book collector."
+  },
+  {
+   "label": "Description",
+   "value": "A heavily damaged off-white book cover contains a bright red rectangle with white serif font that reads “TOWARDS A BETTER LIFE.” Script black text above the rectangle conveys the author’s name, “Kenneth Burke.” Black text below the rectangle reads “BEING A SERIES OF EPISTLES, OR DECLAMATIONS.”"
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-1804"
+  },
+  {
+   "value": "1679828"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14985/towards-a-better-life-from-the-portfolio-in-our-time-covers"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14985/towards-a-better-life-from-the-portfolio-in-our-time-covers"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Estate of R.B. Kitaj, Marlborough Gallery, New York",
+     "width": 1473,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2579"
+        },
+        "format": "image/jpeg",
+        "width": 1473,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2579/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14985/canvas/2579",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14985/annotation/2579",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14985/canvas/2579",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14985/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14985/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2579"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2579/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "label": "Anguish",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2008.15.3"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Juan Abreu"
+  },
+  {
+   "label": "Title",
+   "value": "Anguish"
+  },
+  {
+   "label": "Date",
+   "value": "n.d."
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Bette Ann Schlossberg, Class of 2007\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "47"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 23 3/4 x 19 1/8 inches (60.3 x 48.6 cm)\r\nSheet: 30 x 24 inches (76.2 x 61 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "A X-shape is formed in the center of the composition by two stretched figure-like elements conjoined at the torso. Their arms stretch away and wrap unnaturally backwards to form the X. A large, black oval outlined in red is in the center of each face-like portion. The background is composed of a variety of muted colors, including blue-gray, orange, maroon, black, and light yellow."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-3902"
+  },
+  {
+   "value": "1680965"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/12123/anguish"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/12123/anguish"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-3902",
+     "width": 1656,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4738"
+        },
+        "format": "image/jpeg",
+        "width": 1656,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4738/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12123/canvas/4738",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12123/annotation/4738",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12123/canvas/4738",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12123/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12123/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4738"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4738/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

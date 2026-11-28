@@ -1,0 +1,182 @@
+{
+ "label": "Ode to Affirmative Action",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2009.3.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Carrie Mae Weems"
+  },
+  {
+   "label": "Title",
+   "value": "Ode to Affirmative Action"
+  },
+  {
+   "label": "Date",
+   "value": "1989"
+  },
+  {
+   "label": "Medium",
+   "value": "Paint on vinyl record and gelatin silver print"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "3"
+  },
+  {
+   "label": "State",
+   "value": "1"
+  },
+  {
+   "label": "Dimensions",
+   "value": "23 x 29 inches (58.4 x 73.7 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Carrie Mae Weems questions how we create personal identity in relation to cultural and historical notions of gender and race. In this work Weems awards herself (as performer Dee Dee) a gold record titled Ode to Affirmative Action. Affirmative action, of course, refers to programs and initiatives that seek to increase the representation of women and minorities in areas from which they have been historically excluded.\r\n\r\nWeems includes clues to remind the viewer that African Americans have been left out of the history of music and record production. The record cover’s aesthetic harkens back to the 1960s, and the artist photographs herself as a smooth soul songstress using the name Dee Dee, pointing to popular ‘60s performers like Dee Dee Sharp and Dee Dee Warwick. The title “Live at The Copa” refers to the famed New York club, the Copacabana. The Copa has a charged racial history, once banning black patrons and entertainers. The imagined label, Clarksdale Records, is a reference to Clarksdale, Mississippi, the home of music legends Muddy Waters and Sam Cooke. By awarding Dee Dee a gold record, Weems reclaims power and worth from traditional controlling institutions, often run by white males. However, she presents these accomplishments against the history of segregation and civil rights struggles. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A record cover is displayed next to a golden record, both of which are mounted on a black background. The cover shows a black and white image of a Black woman with short, dark hair in a glittery dress holding up a microphone and singing with her eyes closed. White script text reads “Dee Dee Live at the Copa” and “If You Should Lose Me.” The golden record has a blue center with white text that reads “Ode to Affirmative Action.”"
+  },
+  {
+   "label": "Media",
+   "value": "14827_OB_04"
+  },
+  {
+   "value": "1692852"
+  }
+ ],
+ "attribution": "© Carrie Mae Weems",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14827/ode-to-affirmative-action"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14827/ode-to-affirmative-action"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Carrie Mae Weems. Courtesy of the artist and Jack Shainman Gallery, New York. Photo by Brian Quinby.",
+     "width": 1200,
+     "height": 946,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/60570"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 946,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/60570/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14827/canvas/60570",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14827/annotation/60570",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14827/canvas/60570",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14827/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14827/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/60570"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/60570/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "label": "C.I.A.",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2000.15.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Romuald Hazoumè"
+  },
+  {
+   "label": "Title",
+   "value": "C.I.A."
+  },
+  {
+   "label": "Date",
+   "value": "1999"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "12 x 6 x 8 inches (30.5 x 15.2 x 20.3 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "This sculpture was created during Romuald Hazoumé’s first visit to the United States in the summer of 1999. The artist searched the streets of Harlem for objects that he could then use to create sculptures commenting on the consumerist culture and society he encountered. Although these works may be viewed as “masks”, similar to traditional African masks, Hazoumé identifies himself as an assemblage artist, a sculptor using found materials. Hazoumé, born in Benin in West Africa, is considered one of the most important contemporary artists coming out of Africa today. He has exhibited widely throughout Europe and Asia. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Face made of found objects - plaid sandal, pipe, and sunglasses."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-6133"
+  },
+  {
+   "value": "1681559"
+  }
+ ],
+ "attribution": "© Romuald Hazoumé / Artists Rights Society (ARS), New York.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/9991/cia"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/9991/cia"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Romuald Hazoumé. Photo by Peter Paul Geoffrion.",
+     "width": 1616,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7009"
+        },
+        "format": "image/jpeg",
+        "width": 1616,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7009/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9991/canvas/7009",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9991/annotation/7009",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9991/canvas/7009",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9991/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9991/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7009"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7009/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

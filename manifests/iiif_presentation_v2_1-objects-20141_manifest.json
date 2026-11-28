@@ -1,0 +1,186 @@
+{
+ "label": "The New World Climax–Guantanamo Republic",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2014.25.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Barthélémy Toguo"
+  },
+  {
+   "label": "Title",
+   "value": "The New World Climax–Guantanamo Republic"
+  },
+  {
+   "label": "Date",
+   "value": "2011"
+  },
+  {
+   "label": "Medium",
+   "value": "Woodcut on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "1"
+  },
+  {
+   "label": "State",
+   "value": "1"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 31 1/2 × 23 5/8 inches (80 × 60 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Purchased from Stevenson Gallery, South Africa (2014). Stevenson Gallery acquired the work directly from the artist."
+  },
+  {
+   "label": "Label Text",
+   "value": "The New World Climax is a three-part project by Barthélémy Toguo begun in 2000 that combines sculpture, performance, printmaking, and installation. The series reflects on the significance of sanctioned borders and the artist’s own experience as an immigrant in countries like the United States and France. For this project, Toguo reinterpreted the stamps found in a passport book as large wooden blocks, which he then used in a series of performances that paid tribute to immigrant workers. Toguo lifted the weighty wood to produce unique prints on paper, highlighting both the difficulties that can arise by carrying a non-Western passport, and the labor-intensive jobs often taken up by immigrants. With stamps that read “Illegal,” “Colonisation Imperialism,” and “Guantanamo Republic,” Toguo exposes the absurdities of such labels while also revealing the hypocrisy of Western expansion. The series’ many elements form a critique of imperialism and question the idea of identity itself in today’s globalized world."
+  },
+  {
+   "label": "Description",
+   "value": "A black shaded circle features white letters circling around inside reading “GUANTANAMO REPUBLIC”. The circle is set against a stark white background."
+  },
+  {
+   "label": "Media",
+   "value": "R.2015-391"
+  },
+  {
+   "value": "1686842"
+  }
+ ],
+ "attribution": "© Barthélémy Toguo",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/20141/the-new-world-climaxguantanamo-republic"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/20141/the-new-world-climaxguantanamo-republic"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Barthélémy Toguo",
+     "width": 1157,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25473"
+        },
+        "format": "image/jpeg",
+        "width": 1157,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25473/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20141/canvas/25473",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20141/annotation/25473",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20141/canvas/25473",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20141/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-20141/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25473"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25473/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

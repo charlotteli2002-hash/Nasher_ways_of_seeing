@@ -1,0 +1,174 @@
+{
+ "label": "A Phantom Attempts to Sing as She Once Did on Earth",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2009.12.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Dario Robleto"
+  },
+  {
+   "label": "Title",
+   "value": "A Phantom Attempts to Sing as She Once Did on Earth"
+  },
+  {
+   "label": "Date",
+   "value": "2004"
+  },
+  {
+   "label": "Medium",
+   "value": "Carved de-carbonized bone dust, dehydrated bone calcium, ground amino acids, reel to reel audio loop of a female ghost humming a lullaby made from an E.V.P. recording (Electronic Voice Phenomena: voices and sounds from the past, detected through magnetic audiotape) recorded at a Civil War reenactment at Gettysburg, melted bullet lead, rust, velvet, mahogany, fir, water extendable resin, and typeset"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Blake Byrne, A.B.’57"
+  },
+  {
+   "label": "Dimensions",
+   "value": "11 × 2 × 11 inches (27.94 × 5.08 × 27.94 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Dario Robleto transforms materials from our past into delicately crafted objects layered with history and nostalgia. His art reveals his passion for music, popular culture, alchemy, war, and American history. A Phantom Attempts to Sing as She Once Did on Earth is an object from a fictional company created by the artist called “Lomax & Cleaver.” This name references historical figures Alan Lomax, a sound archivist criticized for stealing the legacy of black musical creativity, and Eldridge Cleaver, a prominent member of the Black Panther Party. “Lomax & Cleaver” is a tongue-in-cheek attempt to create tension in the work that functions as the artist’s commentary on the “lost voices” of America and the authenticity of American history."
+  },
+  {
+   "label": "Description",
+   "value": ""
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-42"
+  },
+  {
+   "value": "1682168"
+  }
+ ],
+ "attribution": "© Dario Robleto",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15186/a-phantom-attempts-to-sing-as-she-once-did-on-earth"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15186/a-phantom-attempts-to-sing-as-she-once-did-on-earth"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Image courtesy of the artist and Praz-Delavallade Gallery, Paris, France. © Dario Robleto.",
+     "width": 1034,
+     "height": 674,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9998"
+        },
+        "format": "image/jpeg",
+        "width": 1034,
+        "height": 674,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9998/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15186/canvas/9998",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15186/annotation/9998",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15186/canvas/9998",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15186/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15186/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9998"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/9998/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

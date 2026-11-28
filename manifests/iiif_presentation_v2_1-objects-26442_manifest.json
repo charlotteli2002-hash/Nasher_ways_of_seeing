@@ -1,0 +1,81 @@
+{
+ "label": "Clothesline",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2025.14.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Maud Florence Gatewood"
+  },
+  {
+   "label": "Title",
+   "value": "Clothesline"
+  },
+  {
+   "label": "Date",
+   "value": "1967"
+  },
+  {
+   "label": "Medium",
+   "value": "Acrylic on panel with applied painted wood elements"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Susan and Michael Hershfield"
+  },
+  {
+   "label": "Dimensions",
+   "value": "72 × 48 × 2 3/4 inches (182.88 × 121.92 × 6.99 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RECENT ACQUISITIONS",
+    "ART OF THE UNITED STATES"
+   ]
+  }
+ ],
+ "attribution": "© Estate of Maud F. Gatewood",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26442/clothesline"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26442/clothesline"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26442/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26442/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json"
+}

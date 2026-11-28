@@ -1,0 +1,174 @@
+{
+ "label": "The Rafter",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2008.15.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Luis Cruz Azaceta"
+  },
+  {
+   "label": "Title",
+   "value": "The Rafter"
+  },
+  {
+   "label": "Date",
+   "value": "n.d."
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Bette Ann Schlossberg, Class of 2007\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "47"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 24 1/4 x 18 1/4 inches (61.6 x 46.4 cm)\r\nSheet: 30 x 24 inches (76.2 x 61 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "The vertically stretched head of a figure with orange skin emerges from within a small brown boat on an orange background. The figure’s mouth is open, and their eyes are wide. Along the right side of the composition, the tips of knives and gun barrels point at the figure."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-3900"
+  },
+  {
+   "value": "1680963"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/12121/the-rafter"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/12121/the-rafter"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-3900",
+     "width": 1658,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4736"
+        },
+        "format": "image/jpeg",
+        "width": 1658,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4736/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12121/canvas/4736",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12121/annotation/4736",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12121/canvas/4736",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12121/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-12121/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4736"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/4736/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

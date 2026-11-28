@@ -1,0 +1,179 @@
+{
+ "label": "CNN-CHAIN",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2012.9.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Thomas Hirschhorn"
+  },
+  {
+   "label": "Title",
+   "value": "CNN-CHAIN"
+  },
+  {
+   "label": "Date",
+   "value": "2002"
+  },
+  {
+   "label": "Medium",
+   "value": "Cardboard, gold wrapping paper, and tape"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of the Rubell Family Collection in honor of Blake Byrne, T’57"
+  },
+  {
+   "label": "Edition",
+   "value": "50"
+  },
+  {
+   "label": "State",
+   "value": "3"
+  },
+  {
+   "label": "Dimensions",
+   "value": "98 1/2 x 31 1/2 x 4 inches (250.2 x 80 x 10.2 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "Thomas Hirschhorn’s use of everyday materials such as packing tape, plastic, and cardboard underlines his desire to make art that is inclusive and accessible to everyone. For Hirschhorn, this is a political stance, rooted in his questioning of society’s determination of value and quality. In Necklace CNN, Hirschhorn creates a monumental necklace in the style of hip-hop “bling” using cheap and common materials. By constructing art out of what many people would consider trash, Hirschhorn not only provides commentary on what art is and where its value lies, but he also addresses issues of quality in popular culture. Enlarging the necklace to mammoth proportions draws attention to its gaudiness. As Hirschhorn states, “Enlarging makes the thing empty.” The “CNN” prominently displayed on the necklace refers to the Cable News Network, with its twenty-four-hour news cycle that by necessity creates news where none exists or repeatedly discusses the same topics until they are hollow words without meaning. Hirschhorn draws an analogy between ratings-conscious reporting and the posturing and social status implied by a piece of jewelry. He highlights the precarious nature of culture when influenced by a desire for the sensational."
+  },
+  {
+   "label": "Description",
+   "value": "In CNN-Chain, Hirschhorn creates a monumental necklace in the style of hip-hop “bling” using materials commonly considered trash. Through the enlarging of the necklace and use of “CNN,” Hirschhorn draws an analogy between ratings-conscious reporting and the posturing and social status implied by a piece of jewelry."
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-2292"
+  },
+  {
+   "value": "1683669"
+  }
+ ],
+ "attribution": "© Thomas Hirschhorn",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17807/cnnchain"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17807/cnnchain"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Thomas Hirschhorn. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1042,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/14677"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1042,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/14677/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17807/canvas/14677",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17807/annotation/14677",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17807/canvas/14677",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17807/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17807/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/14677"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/14677/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

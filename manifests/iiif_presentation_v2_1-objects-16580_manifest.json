@@ -1,0 +1,242 @@
+{
+ "label": "Champion bush-cutter hat",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "L.2.1974.122"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Dan peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Champion bush-cutter hat"
+  },
+  {
+   "label": "Date",
+   "value": "19th century–20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Rattan, plant fibers, feather, and pigment"
+  },
+  {
+   "label": "Classifications",
+   "value": "Textile"
+  },
+  {
+   "label": "Credit Line",
+   "value": "George Way Harley Memorial Collection, Duke University"
+  },
+  {
+   "label": "Dimensions",
+   "value": "8 x 8 x 10 inches (20.3 x 20.3 x 25.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "In the dense forests of Liberia young men compete to quickly clear fields of trees and underbrush so that farmers can plant their crops. The strongest and fastest “cutter of the bush” is honored with a trophy hat that symbolizes his achievement and status. By awarding this prestigious hat to the champion brush cutter, the community acknowledges his role as a strong and energetic leader who helped transform forest into fertile farmland."
+  },
+  {
+   "label": "Description",
+   "value": "Trophy helmet worn by the Champion bushcutter in a semi-religious, seml athletic function."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2012-1357",
+    "R.2012-1358"
+   ]
+  },
+  {
+   "value": "1682643"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16580/champion-bushcutter-hat"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16580/champion-bushcutter-hat"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "",
+     "width": 2000,
+     "height": 1757,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11340"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1757,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11340/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/canvas/11340",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/annotation/11340",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/canvas/11340",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "",
+     "width": 2000,
+     "height": 1767,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11341"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1767,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11341/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/canvas/11341",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/annotation/11341",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/canvas/11341",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16580/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11340"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11340/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

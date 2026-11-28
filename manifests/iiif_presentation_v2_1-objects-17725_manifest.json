@@ -1,0 +1,167 @@
+{
+ "label": "WOMEN'S ROOM AT THE MABUHAY from MABUHAY GARDENS PUNK PHOTOS",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2017.20.7"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Bruce Conner"
+  },
+  {
+   "label": "Title",
+   "value": "WOMEN'S ROOM AT THE MABUHAY from MABUHAY GARDENS PUNK PHOTOS"
+  },
+  {
+   "label": "Date",
+   "value": "1978"
+  },
+  {
+   "label": "Medium",
+   "value": "Gelatin silver print"
+  },
+  {
+   "label": "Classifications",
+   "value": "Photograph"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Kristine Stiles"
+  },
+  {
+   "label": "Dimensions",
+   "value": "11 × 14 inches (27.94 × 35.56 cm)\r\n\r\n"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Provenance",
+   "value": "From the artist to Kristine Stiles, Durham, North Carolina; loan 2012 to Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Description",
+   "value": "A woman leaning against a wall by a sink in a bathroom is photographed in black and white while laughing. A woman in a dress to her left has her arms crossed and glances at her; the bathroom walls are covered in text-based graffiti."
+  },
+  {
+   "label": "Media",
+   "value": "R.2015-642"
+  },
+  {
+   "value": "1686998"
+  }
+ ],
+ "attribution": "© Conner Family Trust, San Francisco",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17725/womens-room-at-the-mabuhay-from-mabuhay-gardens-punk-photos"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17725/womens-room-at-the-mabuhay-from-mabuhay-gardens-punk-photos"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Conner Family Trust, San Francisco",
+     "width": 1500,
+     "height": 1184,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25828"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1184,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25828/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17725/canvas/25828",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17725/annotation/25828",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17725/canvas/25828",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17725/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17725/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25828"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25828/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

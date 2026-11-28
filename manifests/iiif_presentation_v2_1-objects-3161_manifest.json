@@ -1,0 +1,175 @@
+{
+ "label": "Shame to All but to the Dead",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1996.20.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "David Davidovich Burliuk"
+  },
+  {
+   "label": "Title",
+   "value": "Shame to All but to the Dead"
+  },
+  {
+   "label": "Date",
+   "value": "1933"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "66 x 144 inches (167.6 x 365.8 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Painted after immigrating to New York in 1922, this work by David Burliuk represents a complex criticism of the situation many faced in the U.S. during the Great Depression. The painting focuses on the social effects of this economic disaster on the working class. Burliuk created this piece at the same time that American Regionalists produced work that glorified rural and urban America. \r\n\t\r\nAt the right is a shanty town, and at the center, the philosopher Diogenes lies dead with two small stones placed on his eyes. Diogenes was the ancient Greek founder of the Cynic philosophy, and he lived in extreme poverty as a sign of virtue. His lantern, which the philosopher carried in the daytime in order to look for an honest man, appears at the right in front of the unemployed. At the far left is the modern city, the rich industrialists' playground, constructed by workers now neglected and forgotten like those who built Cleopatra's Needle, the ancient Egyptian obelisk in New York City's Central Park, which is visible in the background. \r\n\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A painting depicting an urban scene with various elements. At the west side, there a yellow car drives on a road that curves around a green area with trees and flowers. In the center, there is a dilapidated building with exposed beams and walls. Several people are gathered around this building; one person appears to be lying down under a blanket (and is possibly dead), while others are standing or sitting nearby. To the east, more buildings and structures can be seen, including houses, boats and part of a port. The sky above is blue with some clouds."
+  },
+  {
+   "label": "Media",
+   "value": "1996_20_1_v4_1500"
+  },
+  {
+   "value": "1688317"
+  }
+ ],
+ "attribution": "© The Burliuk Foundation",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/3161/shame-to-all-but-to-the-dead"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/3161/shame-to-all-but-to-the-dead"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Burliuk Foundation. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 706,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30466"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 706,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30466/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-3161/canvas/30466",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-3161/annotation/30466",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-3161/canvas/30466",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-3161/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-3161/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30466"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30466/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

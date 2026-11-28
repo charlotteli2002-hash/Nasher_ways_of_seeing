@@ -1,0 +1,242 @@
+{
+ "label": "Stained glass window border panels with fleur-de-lis design",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1978.20.8"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "French"
+  },
+  {
+   "label": "Title",
+   "value": "Stained glass window border panels with fleur-de-lis design"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1250"
+  },
+  {
+   "label": "Medium",
+   "value": "Stained glass and lead"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mrs. Ella Brummer in memory of her husband, Ernest Brummer.\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "43 3/8 x 4 1/8 inches (110.2 x 10.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MEDIEVAL"
+  },
+  {
+   "label": "Label Text",
+   "value": "These panels served as borders for stained glass windows. They have been attributed to the collegiate church of St. Urbain in Troyes based on stylistic comparisons to other surviving fragments from the church. If from St. Urbain, these colorful panels, which incorporate rich pieces of ruby, amber, and blue glass, might have bordered a grisaille, or monochrome, window in the apse. Notably, the borders are painted with a fleur-de-lis motif, the symbol of the French monarchy, which may indicate that they were created in the 1270s when construction on St. Urbain was supported by Charles of Anjou, the King of Naples and the younger brother of Louis IX, King of France."
+  },
+  {
+   "label": "Description",
+   "value": "Medieval stained glass, Two sections of a border, of diamond-shaped pieces of amber painted in fleur-de-lis design with interlace of deep blue, eclosed by fillets of ruby glass."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "1978_20_8_v2_1500",
+    "7347_OB_04"
+   ]
+  },
+  {
+   "value": "1687764"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/7347/stained-glass-window-border-panels-with-fleurdelis-design"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/7347/stained-glass-window-border-panels-with-fleurdelis-design"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 865,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28590"
+        },
+        "format": "image/jpeg",
+        "width": 865,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28590/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/canvas/28590",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/annotation/28590",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/canvas/28590",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "7347_OB_04",
+     "width": 642,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47101"
+        },
+        "format": "image/jpeg",
+        "width": 642,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/47101/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/canvas/47101",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/annotation/47101",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/canvas/47101",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7347/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28590"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28590/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

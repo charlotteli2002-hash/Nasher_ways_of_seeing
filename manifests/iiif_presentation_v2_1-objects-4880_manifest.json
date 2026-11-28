@@ -1,0 +1,171 @@
+{
+ "label": "In Institution and Trusts there is no place for bureaucratic procrastinators! and Bureaucrats like weeds must be pulled by the works!",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1995.11.12"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Artist Unknown"
+  },
+  {
+   "label": "Title",
+   "value": "In Institution and Trusts there is no place for bureaucratic procrastinators! and Bureaucrats like weeds must be pulled by the works!"
+  },
+  {
+   "label": "Date",
+   "value": "1930"
+  },
+  {
+   "label": "Medium",
+   "value": "Lithograph on paper, mounted on linen"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Richard Segal\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "20 x 14 inches (50.8 x 35.6 cm)\r\n"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "lithograph on paper, mounted on board. Poster."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-4864"
+  },
+  {
+   "value": "1681350"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4880/in-institution-and-trusts-there-is-no-place-for-bureaucratic"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4880/in-institution-and-trusts-there-is-no-place-for-bureaucratic"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-4864",
+     "width": 1413,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5729"
+        },
+        "format": "image/jpeg",
+        "width": 1413,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5729/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4880/canvas/5729",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4880/annotation/5729",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4880/canvas/5729",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4880/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4880/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5729"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5729/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

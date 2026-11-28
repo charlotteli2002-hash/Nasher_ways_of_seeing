@@ -1,0 +1,167 @@
+{
+ "label": "Still Life with Sea Bream, a Cockerel, and Oranges",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2020.12.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Francisco de Barrera"
+  },
+  {
+   "label": "Title",
+   "value": "Still Life with Sea Bream, a Cockerel, and Oranges"
+  },
+  {
+   "label": "Date",
+   "value": "1643"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds provided by Deborah A. DeMott in honor of Sarah Schroth"
+  },
+  {
+   "label": "Dimensions",
+   "value": "23 1/16 × 37 3/16 inches (58.5 × 94.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Provenance",
+   "value": "Private collection, Barcelona; Purchased 26 February 2014 by (Christopher González-Aller), Madrid at Balclis auction house, Barcelona, lot no. 1216."
+  },
+  {
+   "label": "Description",
+   "value": "A still life painted in mostly umbers and muted colors consists of (from west to east) two oranges with leaves, three large fish with slight reddish coloration and a rooster with black and brown coloration hanging from a nail. A large, brass-colored bowl and a set of smaller bowls sits in the background."
+  },
+  {
+   "label": "Media",
+   "value": "24051_OB_03_CROP"
+  },
+  {
+   "value": "1689936"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24051/still-life-with-sea-bream-a-cockerel-and-oranges"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24051/still-life-with-sea-bream-a-cockerel-and-oranges"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1200,
+     "height": 743,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38945"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 743,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38945/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24051/canvas/38945",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24051/annotation/38945",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24051/canvas/38945",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24051/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24051/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38945"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38945/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

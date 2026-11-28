@@ -1,0 +1,174 @@
+{
+ "label": "Untitled (Aurora leaving Cephalus)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2007.7.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Bob Thompson"
+  },
+  {
+   "label": "Title",
+   "value": "Untitled (Aurora leaving Cephalus)"
+  },
+  {
+   "label": "Date",
+   "value": "1964"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Paula Cooper in memory of Raymond D. Nasher\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "12 x 16 inches (30.5 x 40.6 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Bob Thompson was a figurative painter known for his bold and energetic compositions. He combined expressionistic color reminiscent of Matisse with European classical narratives and a personal symbolism. He frequently drew inspiration from the Old Masters and reinterpreted their paintings with his own palette, interests and motifs. Thompson was deeply immersed in New York arts and music circles, befriending artists as well as jazz musicians such as Ornette Coleman. The free-thinking artistic and counter-cultural influences of these contemporaries can be found in his unique body of work. \r\n\r\nThis painting was created in 1964 in New York, before Thompson and his wife returned to live in Europe in 1965. \r\n\r\nThompson adapted this subject from a painting by the French artist Nicolas Poussin (1594-1665), which depicts the classical myth of Aurora and Cephalus. Aurora (also called Eos) was the goddess of the dawn, and she was enamored of, and tried to seduce, Cephalus, who was already married. In Poussin's version Aurora is embracing Cephalus, as the personified figures of the Hours drop flowers to remind her of her obligation to mount her chariot and bring the light of day to the earth. Thompson made numerous changes from Poussin's work, dramatically altering the setting and color scheme. He eliminated a number of figures and details, including Aurora's chariot on the left, but retained her horses. In Thompson's painting the flowers become transformed into his personally symbolic birds. The suggestion of a fertility ritual dominates the composition, overshadowing the recumbent, embracing figures of Aurora and Cephalus on the right.\r\n\r\nExactly how Thompson knew Poussin's painting is not clear, as it is a lesser-known, early work of the artist from a private collection in York, England. It had been reproduced as a black-and-white photograph by Anthony Blunt in a 1949 Burlington Magazine article. Thompson may have been introduced to a reproduction of the painting by his close friend Stephen Pepper, who published on the early Roman work of Poussin. Pepper accompanied Bob and Carole Thompson to London aboard the Queen Elizabeth in 1961 on their first trip to Europe."
+  },
+  {
+   "label": "Description",
+   "value": "A colorful landscape featuring people and animals painted in solid blue, red, yellow, and orange hues under a pink sky with blue clouds and swatches of green earth. Birds and horses are interspersed among the people."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-4560"
+  },
+  {
+   "value": "1681194"
+  }
+ ],
+ "attribution": "© Estate of Bob Thompson. Courtesy of Michael Rosenfeld Gallery, LLC, New York.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11884/untitled-aurora-leaving-cephalus"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11884/untitled-aurora-leaving-cephalus"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Estate of Bob Thompson. Courtesy of Michael Rosenfeld Gallery, LLC, New York, New York. Photo by Peter Paul Geoffrion.",
+     "width": 2000,
+     "height": 1506,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5415"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1506,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5415/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11884/canvas/5415",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11884/annotation/5415",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11884/canvas/5415",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11884/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11884/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5415"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5415/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

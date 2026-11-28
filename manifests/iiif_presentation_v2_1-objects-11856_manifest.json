@@ -1,0 +1,183 @@
+{
+ "label": "Occupation of Alexandria from the portfolio Harper's Pictorial History of the Civil War (Annotated)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2006.7.1.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Kara Walker"
+  },
+  {
+   "label": "Title",
+   "value": "Occupation of Alexandria from the portfolio Harper's Pictorial History of the Civil War (Annotated)"
+  },
+  {
+   "label": "Date",
+   "value": "2005"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset lithograph and screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds provided by Monica M. and Richard D. Segal, the Neely Family, and Barbra and Andrew Rothschild\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "35"
+  },
+  {
+   "label": "State",
+   "value": "35"
+  },
+  {
+   "label": "Dimensions",
+   "value": "image: 16 15/16 x 34 7/16 inches (43 x 87.5 cm)\r\nSheet: 39 × 53 inches (99.1 × 134.6 cm)\r\nFrame: 42 1/8 × 56 1/8 × 2 inches (107 × 142.6 × 5.1 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Kara Walker creates challenging works that address the persistent legacy of slavery in American culture, with its racial and gendered stereotypes and myths.  For the works in this portfolio Walker produced enlargements of prints from Harper's Pictorial History of the Civil War, first published in 1866.  Harper's Pictorial History has long been an inspiration for Walker both in what it depicted about the war as well as what it left out. Walker overlaid these familiar civil war battle landscapes with her own cutouts of African American figures. The solid black silhouettes interrupt and haunt the scenes as larger-than-life, ghostly reminders of the violence and oppression endured by slaves. \r\n\r\nSince the 1990s Walker has used the technique of cut-paper silhouettes placed against a white background.  Historically these types of silhouettes were used to decorate 18th- and 19th-century middle class homes.  Walker appropriates the technique to stage scenes illustrating racial suppression while interweaving Civil War iconography and black racist stereotypes. Walker highlights the similarities between the silhouette and the nature of stereotypes, in which complex details of individuals are reduced or generalized into easily recognizable outlines.\r\n\r\nBorn in California, Kara Walker spent ten years in Atlanta, Georgia, from age 12 until 22, where her father was a professor at Georgia State University. She studied at the Atlanta College of Art and received her MFA at the Rhode Island School of Design. In 1997 she was the youngest person ever to be awarded a John D. and Catherine T. MacArthur Foundation Achievement Award."
+  },
+  {
+   "label": "Description",
+   "value": "A monochromatic composition features soldiers marching in formation along the streets. Onlookers cheer from the sidelines. In the lower east portion of the composition, a silhouette emerges. The central figure is a Black woman, kneeling with her fist raised toward the sky. Behind her, a child emerges from the upper part of her form."
+  },
+  {
+   "label": "Media",
+   "value": "R.2016-593"
+  },
+  {
+   "value": "1687213"
+  }
+ ],
+ "attribution": "© Kara Walker",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11856/occupation-of-alexandria-from-the-portfolio-harpers-pictori"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11856/occupation-of-alexandria-from-the-portfolio-harpers-pictori"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Kara Walker. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1095,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26723"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1095,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26723/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11856/canvas/26723",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11856/annotation/26723",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11856/canvas/26723",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11856/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11856/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26723"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26723/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

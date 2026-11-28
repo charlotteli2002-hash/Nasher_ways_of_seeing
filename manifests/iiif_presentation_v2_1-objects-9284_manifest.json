@@ -1,0 +1,178 @@
+{
+ "label": "Still Life with Blue and White Porcelain",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1998.22.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Cristoforo Munari"
+  },
+  {
+   "label": "Title",
+   "value": "Still Life with Blue and White Porcelain"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1690"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift in honor of Marilyn M. Segal by her children"
+  },
+  {
+   "label": "Dimensions",
+   "value": "11 3/4 x 16 1/4 inches (29.8 x 41.3 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Purchased June 1, 1990 through (Sotheby's, New York, lot 45) by Richard D. Segal; gift 1998 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "The seventeenth century was one of great experimentation and development for still-life painting not only in northern Europe, but also in Cristoforo Munari’s native Italy. This image, typical of the artist and set within a rural landscape, presents an array of edibles and precious objects. Various dishes cascade around sliced squash, peaches, and biscuits, offering a variety of textures that appeal to all the senses. The porcelain objects do not comprise a set, but are individual pieces, most likely made in the Netherlands or imported from China. Munari depicts the dishes from all angles, highlighting the variety of these prized items as well as his own painterly skill. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A typical late 17th century still-life composition with objects considered precious at the time, porcelains, glassware exotic fruits and biscuits. The compostion seems effortlessly arranged but follows strict internal order. The linking of the still-life with the landscape genre is historically correct for the artistic period to which this work belongs."
+  },
+  {
+   "label": "Media",
+   "value": "R.2013-168"
+  },
+  {
+   "value": "1684169"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/9284/still-life-with-blue-and-white-porcelain"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/9284/still-life-with-blue-and-white-porcelain"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1500,
+     "height": 1063,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16717"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1063,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16717/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9284/canvas/16717",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9284/annotation/16717",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9284/canvas/16717",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9284/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-9284/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16717"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16717/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

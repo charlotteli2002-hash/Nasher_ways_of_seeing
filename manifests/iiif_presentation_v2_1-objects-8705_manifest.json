@@ -1,0 +1,178 @@
+{
+ "label": "Sistema de Vigilancia (System of Vigilance) from the portfolio El Lugar y el Tiempo (Time and Place)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1979.37.9"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Juan Genovés"
+  },
+  {
+   "label": "Title",
+   "value": "Sistema de Vigilancia (System of Vigilance) from the portfolio El Lugar y el Tiempo (Time and Place)"
+  },
+  {
+   "label": "Date",
+   "value": "1970"
+  },
+  {
+   "label": "Medium",
+   "value": "Etching on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Dr. Milton F. Campbell\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "92"
+  },
+  {
+   "label": "State",
+   "value": "64"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 12 3/8 x 17 3/8 inches (31.4 x 44.1 cm)\r\nSheet: 19 3/4 x 26 inches (50.2 x 66 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "A group of black colored figures holding batons are found on the bottom of the composition while a larger group of black colored figures are seen running at the top of the composition though only their legs are visible against the white background."
+  },
+  {
+   "label": "Media",
+   "value": "1979_37_9_v2_1500"
+  },
+  {
+   "value": "1689005"
+  }
+ ],
+ "attribution": "© Juan Genovés",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8705/sistema-de-vigilancia-system-of-vigilance-from-the-portfol"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8705/sistema-de-vigilancia-system-of-vigilance-from-the-portfol"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Juan Genovés. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1102,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/33171"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1102,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/33171/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8705/canvas/33171",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8705/annotation/33171",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8705/canvas/33171",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8705/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8705/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/33171"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/33171/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

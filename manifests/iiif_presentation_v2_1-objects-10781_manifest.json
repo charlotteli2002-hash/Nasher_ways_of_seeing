@@ -1,0 +1,179 @@
+{
+ "label": "Kill for Peace from the portfolio Artists and Writers Protest Against the War in Viet Nam",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1972.9.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Carol Summers"
+  },
+  {
+   "label": "Title",
+   "value": "Kill for Peace from the portfolio Artists and Writers Protest Against the War in Viet Nam"
+  },
+  {
+   "label": "Date",
+   "value": "1967"
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mr. and Mrs. Samuel Dorsky\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "81/100"
+  },
+  {
+   "label": "Dimensions",
+   "value": "23 1/2 × 19 1/4 inches (59.69 × 48.9 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Best known for his innovative woodblock prints, Carol Summers departed significantly from his established body of richly colored prints to create this potent political work. During the Vietnam War, Summers, together with other New York-based artists and writers, participated in a group show protesting the conflict’s atrocities and the United States’ involvement. This screenprint takes its title from a popular song by the rock band The Fugs, released in 1966, that also expresses anti-Vietnam War sentiments. The Fugs sing:\r\n\r\n\t… If you don't like the people or the way that they talk,\r\nIf you don't like their manners or the way that they walk,\r\nKill, kill, kill for peace.\r\nKill, kill, kill for peace…\r\n\r\nThe protest song satirizes America’s combat policies and questions the legitimacy of the war itself. Summers integrates this message into his work by reproducing a popular image of a Vietnamese woman and her baby. Printed in black and white, the photo stands in stark contrast to the large red “X” placed on top, a comment on the soaring number of civilian casualties. The holes in the paper suggest actual bullet holes, while the “X” clearly indicates that Vietnamese women and children have become the war’s primary targets. Through such direct imagery, Summers mocks the hypocrisy of “killing for peace” and forces viewers to confront the slaughter of innocent lives overseas.\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A Vietnamese woman and two young children are shown in black and white. The woman stares directly at the observer. A large, bold red “X” is superimposed over them."
+  },
+  {
+   "label": "Media",
+   "value": "R.2013-448"
+  },
+  {
+   "value": "1685406"
+  }
+ ],
+ "attribution": "© Estate of Carol Summers",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10781/kill-for-peace-from-the-portfolio-artists-and-writers-protes"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10781/kill-for-peace-from-the-portfolio-artists-and-writers-protes"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Estate of Carol Summers. Photo by Peter Paul Geoffrion.",
+     "width": 1238,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19963"
+        },
+        "format": "image/jpeg",
+        "width": 1238,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19963/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10781/canvas/19963",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10781/annotation/19963",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10781/canvas/19963",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10781/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10781/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19963"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19963/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

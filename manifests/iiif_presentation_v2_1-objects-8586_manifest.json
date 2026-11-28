@@ -1,0 +1,171 @@
+{
+ "label": "Female “twin” figure with cowrie shell cloak (ere ibeji)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1975.57.6"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Yoruba peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Female “twin” figure with cowrie shell cloak (ere ibeji)"
+  },
+  {
+   "label": "Date",
+   "value": "20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood, metal, glass beads, cowrie shell, cloth, fiber, and pigment\r\n"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Dr. and Mrs. Robert M. Segaul\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "10 5/8 x 9 1/16 x 7 1/16 inches (27 x 23 x 18 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "The Yoruba have one of the highest rates of twin births in the world. Twins (ibeji) are considered special children whose birth signifies good fortune. The loss of a twin is considered a great misfortune. If a twin dies, the mother has a memorial figure (ere ibeji) made and the soul of the deceased twin is transferred to it. The figure is then kept in the home where the mother continues to care for it. This female twin figure wears a cloak of traditional cowrie shell currency, a sign of the material wealth and prosperity of the family who commissioned it."
+  },
+  {
+   "label": "Description",
+   "value": "Ere Ibeji; Twin Ibeji Figure; female with cowrie shell covered garment."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-7805"
+  },
+  {
+   "value": "1681870"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8586/female-twin-figure-with-cowrie-shell-cloak-ere-ibeji"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8586/female-twin-figure-with-cowrie-shell-cloak-ere-ibeji"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-7805",
+     "width": 1763,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8727"
+        },
+        "format": "image/jpeg",
+        "width": 1763,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8727/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8586/canvas/8727",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8586/annotation/8727",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8586/canvas/8727",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8586/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8586/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8727"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8727/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

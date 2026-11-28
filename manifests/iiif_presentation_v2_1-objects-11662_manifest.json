@@ -1,0 +1,171 @@
+{
+ "label": "The Woman of Algiers",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2006.6.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Marlene Dumas"
+  },
+  {
+   "label": "Title",
+   "value": "The Woman of Algiers"
+  },
+  {
+   "label": "Date",
+   "value": "2001"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Collection of the Nasher Museum of Art at Duke University and the Museum of Contemporary Art, Los Angeles. Gift of Blake Byrne, A.B.’57."
+  },
+  {
+   "label": "Dimensions",
+   "value": "79 × 39 1/2 × 1 1/4 inches (200.66 × 100.33 × 3.18 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "Woman of Algiers is based on a black and white photograph taken in 1960 recording the atrocities of the civil war in Algeria. The artist came across the photo in a Dutch newspaper in 2001 where it was published for the first time.  The National Liberation Front launched the Algerian War of Independence to end French colonial rule and return control to the native Islamic Algerians. The civil war lasted from 1954 to 1962 and resulted in hundreds of thousands of deaths.\r\n\r\nIn this painting, two soldiers forcefully hold a young unidentified nude woman. The black censorship bars, inserted by the Dutch newspaper some forty years after the photo was taken, are reproduced by Dumas.  She also crops the soldiers holding the woman, preventing the viewer from identifying them as either French or Algerian. The cultural identity of the woman is likewise uncertain; we cannot be sure if she is a member of the National Liberation Front or a French loyalist of European descent.  \r\n\r\nWith identities unknown, the viewer’s attention focuses on the expressive brushwork and non-naturalistic colors that are characteristic of Dumas’s work. “I hope,” Dumas writes, “that the painting is different from and much more positive than its original source, an homage that would restore the dignity” of a victim of war. The artist transformed the documentary photograph into a painting that embodies the issues in which she is most interested: colonialism, racism, sexism, social injustice, and what she calls “the geography of politics.”\r\n \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A young unidentified nude woman is forcefully held by two soilders with two black censorship bars across her body. The painting is based on a 1960 Dutch news photograph documenting the atrocities of the civil war in Algeria."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-5230"
+  },
+  {
+   "value": "1681517"
+  }
+ ],
+ "attribution": "© Marlene Dumas",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11662/the-woman-of-algiers"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11662/the-woman-of-algiers"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Marlene Dumas. Photography by Peter Paul Geoffrion",
+     "width": 1001,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6106"
+        },
+        "format": "image/jpeg",
+        "width": 1001,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6106/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11662/canvas/6106",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11662/annotation/6106",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11662/canvas/6106",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11662/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11662/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6106"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6106/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

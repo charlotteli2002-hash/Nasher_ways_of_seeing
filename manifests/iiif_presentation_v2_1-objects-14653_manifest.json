@@ -1,0 +1,174 @@
+{
+ "label": "Untitled",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2010.10.3"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Purvis Young"
+  },
+  {
+   "label": "Title",
+   "value": "Untitled"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1985–1999"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of the Rubell Family Collection, Miami"
+  },
+  {
+   "label": "Dimensions",
+   "value": "51 x 49 inches (129.5 x 124.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "While many Outsider artists used their work to send messages about religion, Purvis Young's work comments on the injustices of the world around him. Young lived in Overtown, a section of Miami that was ripped apart by the construction of interstate highway 95 in the 1960s. Young's first widely celebrated artistic project was a large mural he created from castoff materials across the fronts of several abandoned buildings in Overtown. Visible from the interstate, the mural drew attention to the community below, which had largely been ignored when authorities decided to run a highway through its center. \r\n\r\nYoung's mixed-media paintings are packed with a vast array of personal signs and symbols that run beneath their surface appearances. Many of his works include elongated black figures with arms raised skyward. They allude to moments of worship, dance, ritual, protest, and bereavement. The rhythmic patterns of these figures are frequently paired with gestural illustrations of horses. To Young, the horse represented a benevolent symbol of hope that could carry people away from their oppressed state. Trucks, commonly seen in his neighborhood, also embody such hope of escape and transcendence. Floating heads depict angels who watch over people in difficult circumstances. Large black circles symbolize the victimized masses of the world. The large bluish-green circles allude to an all-seeing \"Big Brother\" presence, something he experienced first-hand while he spent some time in prison as a young adult. Young's work addresses issues of urban life such as social stratification and disenfranchisement while still communicating a message of transcendence, triumph, joy, and freedom. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Pieces of wood riddled with holes and nails create rectangular frames within the composition. The frame on the left is filled with horizontal, black, figure-like squiggles on a muted yellow background. The central frame contains faint green trucks and horses on a mottled yellow background. The frame on the right is filled with overlapping vertical squiggles in black, red, and brown."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-4235"
+  },
+  {
+   "value": "1681033"
+  }
+ ],
+ "attribution": "© The Estate of Purvis Young / Licensed by Artists Rights Society (ARS), New York, New York.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14653/untitled"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14653/untitled"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Estate of Purvis Young. Photo by Peter Paul Geoffrion.",
+     "width": 2000,
+     "height": 1752,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5078"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1752,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5078/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14653/canvas/5078",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14653/annotation/5078",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14653/canvas/5078",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14653/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14653/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5078"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5078/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

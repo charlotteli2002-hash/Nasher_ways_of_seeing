@@ -1,0 +1,174 @@
+{
+ "label": "Virgin Adoring the Christ Child with Two Attendants",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2000.22.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pseudo Pier Francesco Fiorentino"
+  },
+  {
+   "label": "Title",
+   "value": "Virgin Adoring the Christ Child with Two Attendants"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1475"
+  },
+  {
+   "label": "Medium",
+   "value": "Tempera, oil, and gold leaf on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Susan E. Levy and Richard W. Levy\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "15 7/8 x 12 7/8 inches (40.3 x 32.7 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Frederick Mason Perkins, Italy [1874-1955]; by inheritance in 1955 to Sacro Convento di San Francesco, Assisi, Italy. Purchased January 19, 1984 through (Sotheby's, lot 91) by Richard L. Feigen & Co, NY. Richard W. and Susan E. Levy by 1984; gift 2000 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "This small panel depicts the Virgin Mary as she contemplates the Christ child resting on a richly decorated cushion. He wears a necklace and bracelets made of coral, a symbol of protection, regeneration, and rebirth. With their elaborate gold halos, the Virgin and Child fill the frame, commanding the focus of the viewer, who originally would have observed the painting in a private domestic setting, like the Madonna of Humility to the left. Mary and the two attendants filling the shallow background would have served as examples of devoted and steadfast worship for the faithful viewer to follow.\r\n\r\nThe name of this painter refers to a contemporary Florentine artist, Pier Francesco Fiorentino, whose images of the Virgin and Child were frequently copied and mass produced in workshop environments."
+  },
+  {
+   "label": "Media",
+   "value": "R.2013-438"
+  },
+  {
+   "value": "1685399"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4398/virgin-adoring-the-christ-child-with-two-attendants"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4398/virgin-adoring-the-christ-child-with-two-attendants"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1208,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19951"
+        },
+        "format": "image/jpeg",
+        "width": 1208,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19951/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4398/canvas/19951",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4398/annotation/19951",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4398/canvas/19951",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4398/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4398/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19951"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/19951/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

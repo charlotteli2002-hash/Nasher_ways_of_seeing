@@ -1,0 +1,171 @@
+{
+ "label": "Red-figure lekanis",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "DCC1981.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Group of the Painter of Naples 1789"
+  },
+  {
+   "label": "Title",
+   "value": "Red-figure lekanis"
+  },
+  {
+   "label": "Date",
+   "value": "4th century BCE"
+  },
+  {
+   "label": "Medium",
+   "value": "Ceramic"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Duke Classical Collection\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "3 15/16 x 10 13/16 x 10 13/16 inches (10 x 27.5 x 27.5 cm)\r\nHeight (with lid): 8 1/16 inches (20.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ANTIQUITIES"
+  },
+  {
+   "label": "Label Text",
+   "value": "The lekanis is a lidded container for small objects and was often presented as a bridal gift. This example is decorated with images of women wearing jewelry and the sakkos, a cloth covering for the hair also seen on other objects in the case. Jewelry, elaborate hairstyles, and fine clothing were as fashionable and in flux as they are today."
+  },
+  {
+   "label": "Description",
+   "value": "Cumae 'C' Style, Group of the Painter of Naples 1789 (Trendall)\r\n\r\nRed-figure Lekanis\r\n\r\nItaly, Campania,  fourth century\r\n\r\nCumae \"C\" Style, Group of the Painter of Naples 1789 (Trendall)\r\n\r\nHeight 10 cm. (with lid 20.5 cm.),\r\n diameter (with handles) 27.5 cm.\r\n\r\n1,300\r\ntaken from Cahn Auktionen AG\r\n21 Sept 2007"
+  },
+  {
+   "label": "Media",
+   "value": "14021_OB_03"
+  },
+  {
+   "value": "1692727"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14021/redfigure-lekanis"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14021/redfigure-lekanis"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "14021_OB_03",
+     "width": 1200,
+     "height": 914,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59056"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 914,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59056/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14021/canvas/59056",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14021/annotation/59056",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14021/canvas/59056",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14021/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14021/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59056"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59056/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

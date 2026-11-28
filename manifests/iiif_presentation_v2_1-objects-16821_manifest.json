@@ -1,0 +1,179 @@
+{
+ "label": "Birth of Feminism from the portfolio Guerilla Girls' Most Wanted: 1985–2008",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2011.6.1.25"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Guerrilla Girls"
+  },
+  {
+   "label": "Title",
+   "value": "Birth of Feminism from the portfolio Guerilla Girls' Most Wanted: 1985–2008"
+  },
+  {
+   "label": "Date",
+   "value": "2001 (printed 2008)"
+  },
+  {
+   "label": "Medium",
+   "value": "Print on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "50"
+  },
+  {
+   "label": "State",
+   "value": "8"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 18 x 12 inches (45.7 x 30.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "This Guerrilla Girls print is styled after a movie poster. On a yellow background is an image of three women dressed in bikinis holding a sign, which reads “Equality Now!” The top of the image reads, “A major Hollywood Studio presents the Birth of Feminism.” At the bottom is the phrase “They made women’s rights look good. Really good.”"
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1082"
+  },
+  {
+   "value": "1682537"
+  }
+ ],
+ "attribution": "© Guerrilla Girls. Courtesy www.guerrillagirls.com.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16821/birth-of-feminism-from-the-portfolio-guerilla-girls-most-wa"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16821/birth-of-feminism-from-the-portfolio-guerilla-girls-most-wa"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Guerrilla Girls. Courtesy www.guerrillagirls.com. Photo by Peter Paul Geoffrion.",
+     "width": 999,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11062"
+        },
+        "format": "image/jpeg",
+        "width": 999,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11062/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16821/canvas/11062",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16821/annotation/11062",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16821/canvas/11062",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16821/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16821/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11062"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11062/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "label": "Untitled",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2024.2.4"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Selina Wintersteen"
+  },
+  {
+   "label": "Title",
+   "value": "Untitled"
+  },
+  {
+   "label": "Date",
+   "value": "1984"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Kristine Stiles"
+  },
+  {
+   "label": "Dimensions",
+   "value": "47 3/4 × 30 3/8 × 3/8 inches (121.29 × 77.15 × 0.95 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  }
+ ],
+ "attribution": "© Selina Wintersteen",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/25981/untitled"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/25981/untitled"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25981/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25981/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json"
+}

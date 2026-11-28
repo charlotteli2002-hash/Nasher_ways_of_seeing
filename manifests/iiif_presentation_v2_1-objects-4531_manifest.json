@@ -1,0 +1,249 @@
+{
+ "label": "Saint John the Baptist",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1998.22.12"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Francesco d'Ubertino Verdi (called Il Bachiacca), attributed"
+  },
+  {
+   "label": "Title",
+   "value": "Saint John the Baptist"
+  },
+  {
+   "label": "Date",
+   "value": "c. 1520–1525"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift in honor of Marilyn M. Segal by her children"
+  },
+  {
+   "label": "Dimensions",
+   "value": "27 x 20 1/4 inches (68.6 x 51.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Central Picture Gallery, New York. Mr. and Mrs. J. O'Connor Lynch by 1960s. M. Roy Fisher [d. 1992]. (Christie's New York, lot 104) by January 12, 1978. Private collection, New York. Purchased January 11, 1990 through (Sotheby's New York, lot 57) by Richard D. Segal; gift 1998 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "Derived from contemporary imagery of the Catholic Saint John the Baptist, the young man here wears a cloak and animal pelt, and points toward a cross made from reeds. John’s thin halo identifies him as a holy figure, and his gesture alludes to Christ’s death by crucifixion. His ivy crown and panther skin (instead of the camel or horse hair common in depictions of the saint) may also tie this figure to Bacchus, the ancient Roman god of wine. The conflation of Christian and pagan traditions during this time was common, and here may be explained by Christ’s Biblical likening to a vine, as well as Bacchus’s reputation as a god who came back to life after death.\r\n\r\nIl Bachiacca, to whom this painting is attributed, worked in Florence, Italy during the High Renaissance—a period of significant creative output by artists such as Michelangelo Buonarroti, Leonardo da Vinci, and Raphael Sanzio. Highly influenced by their work, as well as that of his friend and teacher Andrea del Sarto (1486 – 1530), Il Bachiacca was most noted for his decorative style and tapestry designs. This painting is a copy of a Saint John the Baptist (c. 1517) by Del Sarto at the Worcester Art Museum in Worcester, Massachusetts, which in turn is thought to have been influenced by Leonardo’s Saint John the Baptist (c. 1513) at the Louvre in Paris, France. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "The painting depicts Saint John the Baptist, a young man wearing a cloak, an animal pelt and a darkly-painted crown made of ivy, holding a cross in his right hand. A thin halo circles his head. The figure appears to be staring off into the distance."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2012-1885",
+    "R.2013-171"
+   ]
+  },
+  {
+   "value": "1684172"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4531/saint-john-the-baptist"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4531/saint-john-the-baptist"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2012-1885",
+     "width": 785,
+     "height": 1109,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12232"
+        },
+        "format": "image/jpeg",
+        "width": 785,
+        "height": 1109,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12232/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/canvas/12232",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/annotation/12232",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/canvas/12232",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1130,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16720"
+        },
+        "format": "image/jpeg",
+        "width": 1130,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16720/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/canvas/16720",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/annotation/16720",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/canvas/16720",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4531/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16720"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/16720/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

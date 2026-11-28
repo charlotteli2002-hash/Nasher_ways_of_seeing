@@ -1,0 +1,167 @@
+{
+ "label": "LATINO/A AMERICA",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2021.31.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pedro Lasch"
+  },
+  {
+   "label": "Title",
+   "value": "LATINO/A AMERICA"
+  },
+  {
+   "label": "Date",
+   "value": "2003/2020"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media installation"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Dimensions variable"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Label Text",
+   "value": "This multi-year series consists of the distribution and presentation of a new map of the American continents. The words on these maps—“Latino/a” and “America”—acquire different meanings depending on context and reflect the deep impact of popular shifts in our culture. As Latino/a populations increase in the United States, any easy separation between “America” and “Latin America” becomes impossible. By alternately referring to itself as “America”, the US demonstrates its narrow understanding of what it means to be American, ignoring the numerous other countries and populations that have equal claim to this designation. The different versions of Latino/a America illustrate a common tie, the sharing of a new global understanding of identity and place, or “Latinidad,” that is redefining the English-speaking world. The meaning of “America” is changing, as well as what it means to be “American.” \r\n\r\nThe elements in the series exhibited here include selections from a printed body of work called Route Guides. The Route Guides function under the following premise: During different stays outside the US beginning in 2003, the artist gave identical maps to individuals he personally knew who would cross the US-Mexico border. The maps were the same size and folded so they fit in a purse or pocket. Each person would receive two maps: one for them to keep and one for them to mail back to the artist upon arrival at the final destination. Pedro Lasch has received over two dozen maps that show various degrees of exposure to weather, as well as wear and tear. The artist exhibits these maps in different groups and arrangements, but they are always accompanied by short texts that cite selections of conversations he has had with each migrant, immigrant, or traveler. The pairings of maps and texts are grouped as suites named after the final destination of the participants.\r\n\r\nParticipants in this exhibition are listed below (left to right).\r\n\r\nRoute Guides (#2: Arrival North Carolina), 2005/2008\r\n\r\nCornelio Campos (Mexico) \r\nAntonio Viego (US-Cuba) \r\nRoselia (Mexico) \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A set of three sheets of paper hung side by side display silhouetted maps of North and South America, printed in red and labeled with the text \"LATINO/A AMERICA.\" Each paper is creased to form a pattern of rectangles. The leftmost sheet is covered in dirt-like brown areas, the middle sheet displays some dark markings, and the rightmost sheet is faded and missing some of the rectangular sections in its top left corner. Text is printed on the wall under each sheet, translated in English and Spanish."
+  },
+  {
+   "label": "Media",
+   "value": "23892_OB_02"
+  },
+  {
+   "value": "1689091"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23892/latinoa-america"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/23892/latinoa-america"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Pedro Lasch. Photo by Peter Paul Geoffrion.",
+     "width": 1200,
+     "height": 813,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/34202"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 813,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/34202/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23892/canvas/34202",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23892/annotation/34202",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23892/canvas/34202",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23892/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-23892/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/34202"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/34202/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "label": "Foote's Gun-Boats Ascending to Attack Fort Henry from the portfolio Harper's Pictorial History of the Civil War (Annotated)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2006.7.1.5"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Kara Walker"
+  },
+  {
+   "label": "Title",
+   "value": "Foote's Gun-Boats Ascending to Attack Fort Henry from the portfolio Harper's Pictorial History of the Civil War (Annotated)"
+  },
+  {
+   "label": "Date",
+   "value": "2005"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset lithograph and screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds provided by Monica M. and Richard D. Segal, the Neely Family, and Barbra and Andrew Rothschild\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "35"
+  },
+  {
+   "label": "State",
+   "value": "35"
+  },
+  {
+   "label": "Dimensions",
+   "value": "image: 16 15/16 x 34 7/16 inches (43 x 87.5 cm)\r\nSheet: 39 × 53 inches (99.1 × 134.6 cm)\r\nFrame: 42 1/8 × 56 1/8 × 2 inches (107 × 142.6 × 5.1 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Kara Walker’s work confronts issues of race, gender, and sexuality in the United States by examining the history of slavery and its repercussions throughout society today. In Harper’s Pictorial History of the Civil War (Annotated), Walker screenprinted silhouettes over enlarged reproductions of woodcut prints first published in 1866 by Harper’s Weekly, the most widely read and respected journal during the US Civil War (1861–1865). Her figural “annotations” critique the journal’s “official” historical narrative and question the accuracy of what was then marketed as the “only complete general history of the war and the causes leading to it.” By including images of Black bodies laboring, escaping, and dead, Walker presents an alternate history that foregrounds perspectives long ignored or omitted from the historical record. \r\n\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A monochromatic composition features an open field and a lake or river on the west side. In the center of the image, a silhouette layered on top of the composition dominates the majority of the image. The silhouette is of a ragged cone or pyramid, with an opening in the center. Within this opening, a Black person crawling within a cave."
+  },
+  {
+   "label": "Media",
+   "value": "R.2016-596"
+  },
+  {
+   "value": "1687216"
+  }
+ ],
+ "attribution": "© Kara Walker",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11859/footes-gunboats-ascending-to-attack-fort-henry-from-the-po"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11859/footes-gunboats-ascending-to-attack-fort-henry-from-the-po"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Kara Walker. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1113,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26726"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1113,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26726/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11859/canvas/26726",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11859/annotation/26726",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11859/canvas/26726",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11859/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11859/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26726"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26726/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

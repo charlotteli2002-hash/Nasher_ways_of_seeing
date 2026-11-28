@@ -1,0 +1,179 @@
+{
+ "label": "Museums from the portfolio Guerrilla Girls’ Most Wanted: 1985–2008",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2011.6.1.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Guerrilla Girls"
+  },
+  {
+   "label": "Title",
+   "value": "Museums from the portfolio Guerrilla Girls’ Most Wanted: 1985–2008"
+  },
+  {
+   "label": "Date",
+   "value": "1985 (printed 2008)"
+  },
+  {
+   "label": "Medium",
+   "value": "Print on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "50"
+  },
+  {
+   "label": "State",
+   "value": "8"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 17 x 22 inches (43.2 x 55.9 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "At the top of this print, The Guerrilla Girls ask, “How many women had one-person exhibitions at NYC museums last year?” Using information from the “Art in America Annual, 1985-86,” the group answers, “Guggenheim 0, Metropolitan 0, Modern 1, Whitney 0.”"
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1078"
+  },
+  {
+   "value": "1682534"
+  }
+ ],
+ "attribution": "© Guerrilla Girls. Courtesy www.guerrillagirls.com.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16793/museums-from-the-portfolio-guerrilla-girls-most-wanted-198"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16793/museums-from-the-portfolio-guerrilla-girls-most-wanted-198"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Guerrilla Girls. Courtesy www.guerrillagirls.com. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1154,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11058"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1154,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11058/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16793/canvas/11058",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16793/annotation/11058",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16793/canvas/11058",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16793/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16793/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11058"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11058/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

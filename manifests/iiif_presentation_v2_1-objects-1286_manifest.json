@@ -1,0 +1,171 @@
+{
+ "label": "Organize nurseries, kindergartens, factories, kitchens, dining halls, mechanical laundries - Thus, we can free 1,600,000 new workers for the fulfillment of the Five Year Plan",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1995.11.6"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Artist Unknown"
+  },
+  {
+   "label": "Title",
+   "value": "Organize nurseries, kindergartens, factories, kitchens, dining halls, mechanical laundries - Thus, we can free 1,600,000 new workers for the fulfillment of the Five Year Plan"
+  },
+  {
+   "label": "Date",
+   "value": "1931"
+  },
+  {
+   "label": "Medium",
+   "value": "Lithograph on paper, mounted on linen"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Richard Segal\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "28 1/2 × 20 1/2 inches (72.39 × 52.07 cm)\r\n"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "A women in a red headwrap works bent over a lathe-like machine in the south east corner. Behind her is a view of an identical woman seen from behind, working at the machine. Above her shoulder at the west, covering much of the image is a yellow poster with red block Cyrillic letters and images of laborers in white coats at work."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-6700"
+  },
+  {
+   "value": "1681615"
+  }
+ ],
+ "attribution": "Unknown artist",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1286/organize-nurseries-kindergartens-factories-kitchens-dini"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1286/organize-nurseries-kindergartens-factories-kitchens-dini"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-6700",
+     "width": 1488,
+     "height": 1924,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7584"
+        },
+        "format": "image/jpeg",
+        "width": 1488,
+        "height": 1924,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7584/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1286/canvas/7584",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1286/annotation/7584",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1286/canvas/7584",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1286/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1286/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7584"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/7584/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

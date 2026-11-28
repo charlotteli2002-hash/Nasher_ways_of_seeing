@@ -1,0 +1,171 @@
+{
+ "label": "Beaded bag",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1977.12.20"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Yoruba peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Beaded bag"
+  },
+  {
+   "label": "Date",
+   "value": "1938"
+  },
+  {
+   "label": "Medium",
+   "value": "Glass beads, thread, and cloth"
+  },
+  {
+   "label": "Classifications",
+   "value": "Textile"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mr. Sherwin Bash\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "9 inches (22.9 cm)\r\n9 1/4 x 4 3/4 x 9/16 inches (23.5 x 12 x 1.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Beads are used to decorate crowns, hats, bags, and other items worn by high-ranking chiefs, kings, and diviners. Popular designs include human faces, birds, and flowers. This beaded pouch would have been affixed to a belt and worn on the hip during ceremonial occasions. The inscriptions “1938” on one side, and “Oba” on the other indicate the date of the object and the status of its owner as an oba, or king."
+  },
+  {
+   "label": "Description",
+   "value": "Royal Obas' Purse: belt style, accordian construction, with tassel.  \"Oba 1938\" worked in beads."
+  },
+  {
+   "label": "Media",
+   "value": "1977_12_20_v2"
+  },
+  {
+   "value": "1682894"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4019/beaded-bag"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/4019/beaded-bag"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "1977_12_20_v2",
+     "width": 1277,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12165"
+        },
+        "format": "image/jpeg",
+        "width": 1277,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12165/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4019/canvas/12165",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4019/annotation/12165",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4019/canvas/12165",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4019/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-4019/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12165"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/12165/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

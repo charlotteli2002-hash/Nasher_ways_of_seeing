@@ -1,0 +1,178 @@
+{
+ "label": "Ocupación (Occupation) from the portfolio El Lugar y el Tiempo (Time and Place)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1979.37.8"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Juan Genovés"
+  },
+  {
+   "label": "Title",
+   "value": "Ocupación (Occupation) from the portfolio El Lugar y el Tiempo (Time and Place)"
+  },
+  {
+   "label": "Date",
+   "value": "1970"
+  },
+  {
+   "label": "Medium",
+   "value": "Etching on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Dr. Milton F. Campbell\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "92"
+  },
+  {
+   "label": "State",
+   "value": "64"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 12 3/4 x 17 1/4 inches (32.4 x 43.8 cm)\r\nSheet: 12 7/8 x 17 1/2 inches (32.7 x 44.5 cm)\r\nMat: 19 13/16 x 26 inches (50.3 x 66 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "The composition is separated into eight parts. Each part shows a group of black colored figures clumped together with their arms raised against a white background. Starting from the top left corner and ending at the bottom right corner, each successive part shows the scene in closer view."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-1696"
+  },
+  {
+   "value": "1679767"
+  }
+ ],
+ "attribution": "© Juan Genovés",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/7948/ocupacion-occupation-from-the-portfolio-el-lugar-y-el-tiem"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/7948/ocupacion-occupation-from-the-portfolio-el-lugar-y-el-tiem"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Juan Genovés",
+     "width": 2000,
+     "height": 1542,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2468"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1542,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2468/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7948/canvas/2468",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7948/annotation/2468",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7948/canvas/2468",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7948/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-7948/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2468"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2468/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

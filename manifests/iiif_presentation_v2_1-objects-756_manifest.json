@@ -1,0 +1,178 @@
+{
+ "label": "Via Libre al Frente (Clear at the Front) from the portfolio El Lugar y el Tiempo (Time and Place)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1979.37.5"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Juan Genovés"
+  },
+  {
+   "label": "Title",
+   "value": "Via Libre al Frente (Clear at the Front) from the portfolio El Lugar y el Tiempo (Time and Place)"
+  },
+  {
+   "label": "Date",
+   "value": "1970"
+  },
+  {
+   "label": "Medium",
+   "value": "Etching on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Dr. Milton F. Campbell\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "92"
+  },
+  {
+   "label": "State",
+   "value": "64"
+  },
+  {
+   "label": "Dimensions",
+   "value": "12 5/16 × 17 5/16 inches (31.27 × 43.97 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "The composition is separated into two horizontal parts. The top contains armed black figures running east against a white background. The bottom contains black colored figures jumping downwards in the western direction against a white background."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-1699"
+  },
+  {
+   "value": "1679768"
+  }
+ ],
+ "attribution": "© Juan Genovés",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/756/via-libre-al-frente-clear-at-the-front-from-the-portfolio"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/756/via-libre-al-frente-clear-at-the-front-from-the-portfolio"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Juan Genovés",
+     "width": 2000,
+     "height": 1531,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2471"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1531,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2471/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-756/canvas/2471",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-756/annotation/2471",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-756/canvas/2471",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-756/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-756/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2471"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/2471/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

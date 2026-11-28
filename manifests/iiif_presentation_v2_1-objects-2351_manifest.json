@@ -1,0 +1,183 @@
+{
+ "label": "Glory to the American Worker",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1997.5.1.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Vitaly Komar"
+  },
+  {
+   "label": "Title",
+   "value": "Glory to the American Worker"
+  },
+  {
+   "label": "Date",
+   "value": "1980"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset photolithograph on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "10"
+  },
+  {
+   "label": "State",
+   "value": "5"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 24 × 20 inches (60.96 × 50.8 cm)\r\nImage: 24 × 16 5/8 inches (60.96 × 42.23 cm)\r\nFrame: 29 × 23 inches (73.66 × 58.42 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Ronald Feldman Fine Arts, Inc."
+  },
+  {
+   "label": "Description",
+   "value": "A poster with a red background with white text at the top that reads \"GLORY TO THE AMERICAN WORKER.\" Below the text, there are four women in swimsuits clapping or cheering around a man wearing work clothes including a cap and suspenders, holding an axe in one hand and resting the other hand on his hip."
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1158"
+  },
+  {
+   "value": "1682569"
+  }
+ ],
+ "attribution": "© Vitaly Komar and Alex Melamid",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2351/glory-to-the-american-worker"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2351/glory-to-the-american-worker"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Vitaly Komar and Alex Melamid. Photo by Peter Paul Geoffrion.",
+     "width": 1035,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11138"
+        },
+        "format": "image/jpeg",
+        "width": 1035,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11138/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2351/canvas/11138",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2351/annotation/11138",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2351/canvas/11138",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2351/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2351/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11138"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11138/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

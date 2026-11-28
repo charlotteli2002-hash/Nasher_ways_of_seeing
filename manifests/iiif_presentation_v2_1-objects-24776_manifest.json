@@ -1,0 +1,167 @@
+{
+ "label": "LATINO/A AMERICA",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2021.31.1.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pedro Lasch"
+  },
+  {
+   "label": "Title",
+   "value": "LATINO/A AMERICA"
+  },
+  {
+   "label": "Date",
+   "value": "2003/2020"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media installation"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Dimensions",
+   "value": "42 13/16 × 29 5/8 inches (108.74 × 75.25 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "Cornelio Campos (México) crossed 3 times\r\n…the most critical time is when you are waiting to cross. Tension grows as you move from our village to the border itself. Imagine you are entering a concert or mass spectacle  but everyone there is trying to cross the border…everyone is trying to sell you something…I remember seeing a man holding milk bottles and crying desperately…he had lost his wife and baby…\r\nCornelio Campos (México) cruzo 3 veces\r\n…el tiempo mas crítico es cuando estas esperando a cruzar. La tension crece conforme te acercas desde tu pueblo hasta la frontera misma. Imagínate que estás en la entrada de un concierto o espectáculo de masas, pero todos los que están ahi quieren cruzar la frontera…todo mundo trata de venderte algo…recuerdo ver a un señor l orando desesperado cargando mamilas llenas y otra comida…su bebé y esposa se le habían perdido…"
+  },
+  {
+   "label": "Media",
+   "value": "24776_OB_01"
+  },
+  {
+   "value": "1691448"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24776/latinoa-america"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24776/latinoa-america"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 589,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46097"
+        },
+        "format": "image/jpeg",
+        "width": 589,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46097/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24776/canvas/46097",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24776/annotation/46097",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24776/canvas/46097",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24776/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24776/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46097"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46097/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

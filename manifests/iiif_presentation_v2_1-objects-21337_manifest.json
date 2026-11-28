@@ -1,0 +1,183 @@
+{
+ "label": "To The Revolution from ACT UP Art Box",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2017.4.1.7"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Nancy Spero"
+  },
+  {
+   "label": "Title",
+   "value": "To The Revolution from ACT UP Art Box"
+  },
+  {
+   "label": "Date",
+   "value": "1984 / 1994"
+  },
+  {
+   "label": "Medium",
+   "value": "Hand-printed ink on box lid"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Blake Byrne, A.B.’57"
+  },
+  {
+   "label": "Edition",
+   "value": "95 + 2 AP"
+  },
+  {
+   "label": "State",
+   "value": "27"
+  },
+  {
+   "label": "Dimensions",
+   "value": "5 x 24 x 14 inches (12.7 x 61 x 35.6 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Provenance",
+   "value": "Richard Anderson Gallery / Act Up, from there purchased by Blake Byrne on 5 November 1994.  \r\n"
+  },
+  {
+   "label": "Label Text",
+   "value": "\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Figure drawings of people running with multicolored background on wood; text overlaid on this\r\n\r\n"
+  },
+  {
+   "label": "Media",
+   "value": "21337_OB_02"
+  },
+  {
+   "value": "1689765"
+  }
+ ],
+ "attribution": "© The Estate of Nancy Spero / Artists Rights Society (ARS), New York.",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/21337/to-the-revolution-from-act-up-art-box"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/21337/to-the-revolution-from-act-up-art-box"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Estate of Nancy Spero / Artists Rights Society (ARS), New York. Photo by Peter Paul Geoffrion",
+     "width": 1200,
+     "height": 800,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/37457"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 800,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/37457/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21337/canvas/37457",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21337/annotation/37457",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21337/canvas/37457",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21337/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-21337/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/37457"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/37457/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

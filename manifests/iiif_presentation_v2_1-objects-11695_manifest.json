@@ -1,0 +1,242 @@
+{
+ "label": "El Gringo from the suite Point of View: An Anthology of the Moving Image",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2017.4.35.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Francis Alÿs"
+  },
+  {
+   "label": "Title",
+   "value": "El Gringo from the suite Point of View: An Anthology of the Moving Image"
+  },
+  {
+   "label": "Date",
+   "value": "2003"
+  },
+  {
+   "label": "Medium",
+   "value": "Video (color, sound)"
+  },
+  {
+   "label": "Classifications",
+   "value": "Video"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Blake Byrne, A.B.’57\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "4:12 minutes"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "In El Gringo, viewers experience the discomfort of being an outsider when the camera is confronted by a pack of snarling dogs.\r\n\r\nPoint of View: an Anthology of the Moving Image was created to make video, film and digital work more accessible.  The collection is comprised of eleven commissioned works by some of the most important artists working in these media today.  As a relatively new art form, video art can be challenging for viewers.  In our everyday lives, much of what we see on screens (televisions, computers, iPods, etc.) tells a story.  Video art, however, is often non-narrative, and non-linear. The four works in this selection invite us to slow down and take time to look at the world in a new way. \r\n\r\nExtended viewing and patience are often rewarded in video art.  Be conscious of your reactions to what you see.  Do the images or sounds remind you of things in your own life?  Is it confusing or enjoyable?  Think about why the artist might have ordered or layered the images the way he or she did.  How does the anthology's title, Point of View, relate to the artwork?  Whose point of view is displayed, and how does it relate to your own personal point of view?\r\n \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "In El Gringo, viewers experience the discomfort of being an outsider when the camera is confronted by a pack of snarling dogs."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2012-840",
+    "R.2017-658"
+   ]
+  },
+  {
+   "value": "1682444"
+  }
+ ],
+ "attribution": "ARS",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11695/el-gringo-from-the-suite-point-of-view-an-anthology-of-the"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11695/el-gringo-from-the-suite-point-of-view-an-anthology-of-the"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2012-840",
+     "width": 2000,
+     "height": 1182,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10813"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1182,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10813/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/canvas/10813",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/annotation/10813",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/canvas/10813",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "R.2017-658",
+     "width": 2000,
+     "height": 1146,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28196"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1146,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28196/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/canvas/28196",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/annotation/28196",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/canvas/28196",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11695/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10813"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10813/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

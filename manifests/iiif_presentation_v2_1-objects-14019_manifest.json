@@ -1,0 +1,171 @@
+{
+ "label": "Core-formed amphoriskos",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "DCC1975.6"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Egyptian/Greek"
+  },
+  {
+   "label": "Title",
+   "value": "Core-formed amphoriskos"
+  },
+  {
+   "label": "Date",
+   "value": "5th century–4th century BCE"
+  },
+  {
+   "label": "Medium",
+   "value": "Core-formed glass"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Duke Classical Collection, gift of Mr. and Mrs. Frederick von Canon\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "2 15/16 x 1 15/16 x 1 15/16 inches (7.5 x 5 x 5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ANTIQUITIES"
+  },
+  {
+   "label": "Label Text",
+   "value": "This amphoriskos, or \"little amphora,\" was intended to contain perfumed oil. It is a miniature of a much larger clay transport vessel, the standard amphora. The manufacturing technique seen here pre-dates blown glass, and instead was formed of strands of molten glass in a mold around a core of clay or dung attached to a rod, which was removed after the glass hardened."
+  },
+  {
+   "label": "Description",
+   "value": "Glass amphoriskos\r\nCore-formed Amphoriskos\r\nEgypt, fifth/fourth century BCE\r\nSome surface abrasion.\r\nheight 7.5 cm., diameter 5 cm.\r\n\r\n4,000-7,000\r\ntaken from Christies Fri 11 Dec 2009\r\n2,000-3,000\r\ntaken from Christies Wed 3 Jun 2009"
+  },
+  {
+   "label": "Media",
+   "value": "DCC_1975_6_v1"
+  },
+  {
+   "value": "1683179"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14019/coreformed-amphoriskos"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14019/coreformed-amphoriskos"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "DCC_1975_6_v1",
+     "width": 540,
+     "height": 984,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13093"
+        },
+        "format": "image/jpeg",
+        "width": 540,
+        "height": 984,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13093/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14019/canvas/13093",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14019/annotation/13093",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14019/canvas/13093",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14019/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14019/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13093"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13093/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "label": "Hanging in Chains from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1999.7.1.FF"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "R.B. Kitaj"
+  },
+  {
+   "label": "Title",
+   "value": "Hanging in Chains from the portfolio In Our Time: Covers for a Small Library After the Life for the Most Part"
+  },
+  {
+   "label": "Date",
+   "value": "1969"
+  },
+  {
+   "label": "Medium",
+   "value": "Screenprint"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Robert Anthoine\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Image: 18 3/4 x 11 1/8 inches (47.6 x 28.3 cm)\r\nSheet: 30 9/16 x 22 9/16 inches (77.6 x 57.3 cm)\r\nMat: 34 x 26 inches (86.4 x 66 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "American-born and British-based artist R. B. Kitaj began to work in screenprinting at Kelpra Studio in the mid-1960s. He was immensely prolific, collaborating on over sixty-five single prints and four major suites, including this series, In Our Time. For these prints, Kitaj selected books from his personal library to reproduce in order to explore the visual qualities of their covers, as well as the personal implications of their content. Kitaj was an avid reader and the covers, transferred through the process of photoscreenprinting, are reproduced in thorough detail, revealing their texture and wear as three-dimensional objects handled over time. Inspired by critical theorist Walter Benjamin’s 1931 essay “Unpacking My Library: A Talk about Book Collecting,” translated into English in 1968, Kitaj pursued his cultural and artistic identity through subjects as varied as history, film, literature, Jewish identity, and politics. Disassociated from their normal use, the books function here as aesthetic curiosities and provide a complex portrait of Kitaj as an artist and book collector."
+  },
+  {
+   "label": "Description",
+   "value": "A looped chain hangs down from a hook embedded in a piece of wood on a mottled light-yellow book cover. Black text above the image reads “HANGING IN CHAINS.” Parts of the text has been worn away and a line of red mars the top right corner."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2017-1384",
+    "R.2017-1385"
+   ]
+  },
+  {
+   "value": "1687936"
+  }
+ ],
+ "attribution": "© The Estate of R.B. Kitj",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14973/hanging-in-chains-from-the-portfolio-in-our-time-covers-for"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/14973/hanging-in-chains-from-the-portfolio-in-our-time-covers-for"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© The Estate of R.B. Kitaj, Marlborough Gallery, New York. Photo by Peter Paul Geoffrion.",
+     "width": 1001,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29032"
+        },
+        "format": "image/jpeg",
+        "width": 1001,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29032/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/canvas/29032",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/annotation/29032",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/canvas/29032",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "© The Estate of R.B. Kitaj, Marlborough Gallery, New York. Photo by Peter Paul Geoffrion.",
+     "width": 1011,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29033"
+        },
+        "format": "image/jpeg",
+        "width": 1011,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29033/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/canvas/29033",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/annotation/29033",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/canvas/29033",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-14973/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29033"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/29033/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

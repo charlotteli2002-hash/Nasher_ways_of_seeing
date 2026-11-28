@@ -1,0 +1,171 @@
+{
+ "label": "Standing female figure",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1978.48.146"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Baule peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Standing female figure"
+  },
+  {
+   "label": "Date",
+   "value": "19th century– 20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Pigment on wood"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mr. and Mrs. Ralph and Virginia Neely\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "12 5/8 x 2 3/16 x 2 3/16 inches (32 x 5.5 x 5.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Originally kept in a shrine to honor forest spirits (bo usu), this figure represents the ideal of female beauty, including carefully styled hair, body scarification, symmetrical features, a steady gaze, and a relaxed posture. Though forest spirits are considered wild and non-human, their sculptures always have the features of ideal people – the spirits might become angered otherwise. Traces of kaolin clay and sacrificial materials (including possibly animal blood, millet, or kola nut) can be seen on the body of this sculpture.\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Female ancestor figure, tribal scarification and identification marks on front and back, commorative of of chief's wife, fine detail carving, old handling patina (paired with 78.48.145)"
+  },
+  {
+   "label": "Media",
+   "value": "1978_48_146_v1"
+  },
+  {
+   "value": "1683247"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8067/standing-female-figure"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/8067/standing-female-figure"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "1978_48_146_v1",
+     "width": 258,
+     "height": 864,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13374"
+        },
+        "format": "image/jpeg",
+        "width": 258,
+        "height": 864,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13374/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8067/canvas/13374",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8067/annotation/13374",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8067/canvas/13374",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8067/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-8067/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13374"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/13374/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

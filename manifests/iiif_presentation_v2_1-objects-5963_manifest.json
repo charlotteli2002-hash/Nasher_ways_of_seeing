@@ -1,0 +1,171 @@
+{
+ "label": "Small tunic",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1973.1.740"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Chimú (Peru)"
+  },
+  {
+   "label": "Title",
+   "value": "Small tunic"
+  },
+  {
+   "label": "Date",
+   "value": "1150–1450"
+  },
+  {
+   "label": "Medium",
+   "value": "Cotton and camelid fiber"
+  },
+  {
+   "label": "Classifications",
+   "value": "Textile"
+  },
+  {
+   "label": "Credit Line",
+   "value": "The Paul A. and Virginia Clifford Collection\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "13 1/2 x 14 1/2 inches (34.3 x 36.8 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "ART OF THE AMERICAS"
+  },
+  {
+   "label": "Label Text",
+   "value": "This tunic comes from the Chimú civilization, which ruled the northern coast of modern-day Peru from 1150–1450 AD. It is more commonly known as an <span style=\"font-style:italic;\">unku</span>, the word for tunic in Quechua, an Indigenous  language spoken for centuries and still used today across the region. This figure likely depicts an elite man or political leader with earspools and a crescent headdress, indications of his wealth and status. The tunic was not intended to be worn by a person, as the slit for the head is much too small. Instead, it was likely a burial offering. \r\n\r\nThis object was the first to enter the collection of Paul Clifford, who donated more than 800 pieces to the former Duke University Museum of Art in 1973. Since international laws regarding the collecting of antiquities were not well enforced during this time, many collectors acquired objects through methods today considered illegal and unethical."
+  },
+  {
+   "label": "Description",
+   "value": "Brown gauze, red and yellow figure on back and front"
+  },
+  {
+   "label": "Media",
+   "value": "5963_OB_02_WHTBKG"
+  },
+  {
+   "value": "1690113"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5963/small-tunic"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/5963/small-tunic"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1109,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41921"
+        },
+        "format": "image/jpeg",
+        "width": 1109,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41921/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5963/canvas/41921",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5963/annotation/41921",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5963/canvas/41921",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5963/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-5963/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41921"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41921/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

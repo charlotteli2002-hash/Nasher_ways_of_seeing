@@ -1,0 +1,178 @@
+{
+ "label": "Allegorical Portrait of a Lady (after Caspar Netscher)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1998.22.10"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pieter Cornelisz van Slingeland, attributed"
+  },
+  {
+   "label": "Title",
+   "value": "Allegorical Portrait of a Lady (after Caspar Netscher)"
+  },
+  {
+   "label": "Date",
+   "value": "17th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift in honor of Marilyn M. Segal by her children"
+  },
+  {
+   "label": "Dimensions",
+   "value": "20 1/8 x 15 1/8 inches (51.1 x 38.4 cm)\r\nFrame: 30 1/8 x 25 3/4 x 2 1/2 inches (76.5 x 65.4 x 6.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "PROVENANCE RESEARCH",
+    "EUROPEAN"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Purchased October 13, 1989 through (Sotheby's New York, lot 64) by Richard D. Segal; gift 1998 to Duke University Museum of Art, now Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "This painting—a near replica of Caspar Netscher’s portrait of Madame de Montespan (a mistress of King Louis XIV of France)—shows a richly adorned sitter with silk garments and pearls indicating her wealth and status. In the woman’s right hand are two roses, symbolizing love, while in her left hand is a white lily, a symbol of beauty and purity. Her foot rests on another plant, perhaps an anemone, representing death. The table on which the sitter’s arm rests holds two books and a celestial globe, suggesting knowledge and wisdom. Such symbolic elements were integrated into the portraits of men and women at the courts of France and Flanders during this period and were used to illustrate the character of the sitter. This portrait, therefore, not only records the lady’s physical appearance, but also indicates that she was a woman admired for her intellect and beauty."
+  },
+  {
+   "label": "Description",
+   "value": "The painting depicts a seated individual wearing a white blouse with puffed sleeves and a dark bodice adorned with gold details, holding a small flower in the right hand. To the east, there is a table covered with an ornate red and gold patterned cloth, with an open book and a globe on it. The background is very dimly lit; small bits of the sky at dawn or dusk are visible at the east."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-5246"
+  },
+  {
+   "value": "1681526"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1380/allegorical-portrait-of-a-lady-after-caspar-netscher"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/1380/allegorical-portrait-of-a-lady-after-caspar-netscher"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1542,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6122"
+        },
+        "format": "image/jpeg",
+        "width": 1542,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6122/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1380/canvas/6122",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1380/annotation/6122",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1380/canvas/6122",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1380/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-1380/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6122"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/6122/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

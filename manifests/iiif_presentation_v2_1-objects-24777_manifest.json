@@ -1,0 +1,167 @@
+{
+ "label": "LATINO/A AMERICA",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2021.31.1.2"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Pedro Lasch"
+  },
+  {
+   "label": "Title",
+   "value": "LATINO/A AMERICA"
+  },
+  {
+   "label": "Date",
+   "value": "2003/2020"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media installation"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Dimensions",
+   "value": "43 × 40 inches (109.22 × 101.6 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "MODERN & CONTEMPORARY"
+  },
+  {
+   "label": "Label Text",
+   "value": "Antonio Viego (U.S.-Cuba) crossed 11 times\r\n…by insisting that the border subject is a subject in language, we would deepen further the overall complexity and profundity of our explanations for what is suffered as lost, since we would be challenged to read for both the losses that constitute subjectivity as well as those losses attributable to the unequal distribution of social material resources. \r\nAntonio Viego (U.S.-Cuba) cruzó 11 veces\r\n…al insister que la frontera es un sujeto del lenguaje, elaboraríamos con mayor complejidad y profundidad nuestras explicaciones de lo que se sufre y se pierde. Se daría un reto para buscar y entender tanto las pé didas relacionadas a la subjetividad, como aquellas que se deben a la distribución desigual de los recursos materials y sociales."
+  },
+  {
+   "label": "Media",
+   "value": "24777_OB_01"
+  },
+  {
+   "value": "1691449"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24777/latinoa-america"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/24777/latinoa-america"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 609,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46098"
+        },
+        "format": "image/jpeg",
+        "width": 609,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46098/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24777/canvas/46098",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24777/annotation/46098",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24777/canvas/46098",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24777/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-24777/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46098"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/46098/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

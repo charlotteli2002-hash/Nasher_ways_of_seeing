@@ -1,0 +1,254 @@
+{
+ "label": "Banks's Army Leaving Simmsport from the portfolio Harper's Pictorial History of the Civil War (Annotated)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2006.7.1.4"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Kara Walker"
+  },
+  {
+   "label": "Title",
+   "value": "Banks's Army Leaving Simmsport from the portfolio Harper's Pictorial History of the Civil War (Annotated)"
+  },
+  {
+   "label": "Date",
+   "value": "2005"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset lithograph and screenprint on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds provided by Monica M. and Richard D. Segal, the Neely Family, and Barbra and Andrew Rothschild\r\n"
+  },
+  {
+   "label": "Edition",
+   "value": "35"
+  },
+  {
+   "label": "State",
+   "value": "35"
+  },
+  {
+   "label": "Dimensions",
+   "value": "image: 16 15/16 x 34 7/16 inches (43 x 87.5 cm)\r\nSheet: 39 × 53 inches (99.1 × 134.6 cm)\r\nFrame: 42 1/8 × 56 1/8 × 2 inches (107 × 142.6 × 5.1 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "Kara Walker’s work confronts issues of race, gender, and sexuality in the United States by examining the history of slavery and its repercussions throughout society today. In Harper’s Pictorial History of the Civil War (Annotated), Walker screenprinted silhouettes over enlarged reproductions of woodcut prints first published in 1866 by Harper’s Weekly, the most widely read and respected journal during the US Civil War (1861–1865). Her figural “annotations” critique the journal’s “official” historical narrative and question the accuracy of what was then marketed as the “only complete general history of the war and the causes leading to it.” By including images of Black bodies laboring, escaping, and dead, Walker presents an alternate history that foregrounds perspectives long ignored or omitted from the historical record. \r\n\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Each print in this portfolio is an enlargement (offset lithography) of a woodcut plate from Ed. Alfred H. Guernsey and Henry M. Alden's Harper's Pictorial History of the Civil War (first published in Chicago in 1866) overlaid with Walker's silkscreen cutout figures rendered in solid black sihouette."
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2011-4254",
+    "R.2016-595"
+   ]
+  },
+  {
+   "value": "1687215"
+  }
+ ],
+ "attribution": "© Kara Walker",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11858/bankss-army-leaving-simmsport-from-the-portfolio-harpers-p"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/11858/bankss-army-leaving-simmsport-from-the-portfolio-harpers-p"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "Image courtesy of Sikkema Jenkins & Co., New York, NY. © Kara Walker.",
+     "width": 2000,
+     "height": 1464,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5098"
+        },
+        "format": "image/jpeg",
+        "width": 2000,
+        "height": 1464,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/5098/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/canvas/5098",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/annotation/5098",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/canvas/5098",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "© Kara Walker. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1129,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26725"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1129,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26725/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/canvas/26725",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/annotation/26725",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/canvas/26725",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-11858/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26725"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/26725/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

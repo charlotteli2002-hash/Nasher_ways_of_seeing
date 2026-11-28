@@ -1,0 +1,242 @@
+{
+ "label": "Mask (gle wa)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "L.2.1974.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Mano peoples"
+  },
+  {
+   "label": "Title",
+   "value": "Mask (gle wa)"
+  },
+  {
+   "label": "Date",
+   "value": "19th century– 20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood, cloth, teeth, metal, and glass beads"
+  },
+  {
+   "label": "Classifications",
+   "value": "Sculpture"
+  },
+  {
+   "label": "Credit Line",
+   "value": "George Way Harley Memorial Collection, Duke University"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Mask only: 11 1/4 x 5 x 4 1/2 inches (28.6 x 12.7 x 11.4 cm)\r\nMask with cloth: 36 x 5 x 4 1/2 inches (91.4 x 12.7 x 11.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "Ranked among one of the most powerful masks in the Mano male secret society (Poro), this “judgment” mask (gle wa) would have been used in customary law trials to decide the fate of defendants. Among the Mano and their neighbors in the forest regions of Liberia, masks were ascribed enormous political power. The authority to pass judgment and give out punishment was thus deflected from any individual in a tightly knit community onto the higher authority of the spirit world. The mask is covered in sacrificial offerings (animal blood, kola nut, and grains) and loaded with symbols of power, from its severe presence and traces of fiery red lips to the carved wooden leopard teeth that dangle below the mouth."
+  },
+  {
+   "label": "Description",
+   "value": "Mask: \"The Judge\", moveable jaw, red cloth attached to bottom of mask, fiber twine with cobalt blue trade glass beads and carved wooden leopard teeth attached to ends also dangle from bottom of mask, real teeth inserted in mouth"
+  },
+  {
+   "label": "Media",
+   "value": [
+    "R.2011-7195",
+    "L_2_1974_1_v4_1500"
+   ]
+  },
+  {
+   "value": "1687571"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15554/mask-gle-wa"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/15554/mask-gle-wa"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-7195",
+     "width": 1460,
+     "height": 1748,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8092"
+        },
+        "format": "image/jpeg",
+        "width": 1460,
+        "height": 1748,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8092/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/canvas/8092",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/annotation/8092",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/canvas/8092",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    },
+    {
+     "label": "Photo by Peter Paul Geoffrion",
+     "width": 1115,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28210"
+        },
+        "format": "image/jpeg",
+        "width": 1115,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28210/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/canvas/28210",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/annotation/28210",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/canvas/28210",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-15554/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28210"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/28210/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

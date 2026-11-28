@@ -1,0 +1,170 @@
+{
+ "label": "Who is Malala",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2025.27.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Carlos Vega"
+  },
+  {
+   "label": "Title",
+   "value": "Who is Malala"
+  },
+  {
+   "label": "Date",
+   "value": "2016"
+  },
+  {
+   "label": "Medium",
+   "value": "Mixed media including oil and etched lead on panel"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Isabella del Frate Rayburn"
+  },
+  {
+   "label": "Dimensions",
+   "value": "62 3/8 × 52 3/8 × 2 5/8 inches (158.43 × 133.03 × 6.67 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RECENT ACQUISITIONS"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "A woman identified as Malala Yousafzai is depicted seated with a backpack resting in her lap. She clutches her headwrap at her chest and looks off to the right foreground. She sits against a lead background with jewel-like shapes radiating around her. A barrel points at her head from the upper left corner."
+  },
+  {
+   "label": "Media",
+   "value": "26618_OB_04"
+  },
+  {
+   "value": "1692725"
+  }
+ ],
+ "attribution": "© Carlos Vega. Courtesy of the artist and Jack Shainman Gallery, New York",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26618/who-is-malala"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26618/who-is-malala"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "©Carlos Vega. Image courtesy Jack Shainman Gallery",
+     "width": 960,
+     "height": 1200,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59023"
+        },
+        "format": "image/jpeg",
+        "width": 960,
+        "height": 1200,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59023/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26618/canvas/59023",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26618/annotation/59023",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26618/canvas/59023",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26618/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26618/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59023"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/59023/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

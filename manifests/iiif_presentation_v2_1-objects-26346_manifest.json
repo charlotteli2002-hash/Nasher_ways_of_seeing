@@ -1,0 +1,81 @@
+{
+ "label": "Explosion",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2025.13.28"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Eve Aschheim"
+  },
+  {
+   "label": "Title",
+   "value": "Explosion"
+  },
+  {
+   "label": "Date",
+   "value": "1984"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil and spray paint on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Kristine Stiles"
+  },
+  {
+   "label": "Dimensions",
+   "value": "82 5/8 × 59 3/4 × 2 3/8 inches (209.87 × 151.77 × 6.03 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RECENT ACQUISITIONS",
+    "ART OF THE UNITED STATES"
+   ]
+  }
+ ],
+ "attribution": "© Eve Aschheim",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26346/explosion"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/26346/explosion"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26346/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-26346/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json"
+}

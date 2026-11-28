@@ -1,0 +1,171 @@
+{
+ "label": "Spoon (wunkirmian)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "L.2.1974.130"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Dan peoples (Liberia)"
+  },
+  {
+   "label": "Title",
+   "value": "Spoon (wunkirmian)"
+  },
+  {
+   "label": "Date",
+   "value": "19th century–20th century"
+  },
+  {
+   "label": "Medium",
+   "value": "Wood and fiber"
+  },
+  {
+   "label": "Classifications",
+   "value": "(not assigned)"
+  },
+  {
+   "label": "Credit Line",
+   "value": "George Way Harley Memorial Collection, Duke University"
+  },
+  {
+   "label": "Dimensions",
+   "value": "20 x 5 7/8 x 2 1/2 inches (50.8 x 14.9 x 6.4 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": "AFRICAN"
+  },
+  {
+   "label": "Label Text",
+   "value": "The wunkirmian is a large ceremonial spoon or ladle carved to honor a particular woman who has distinguished herself through kindness or hospitality. Serving as an emblem of rank and a sign of official duty, this spoon would have been owned by a high-status woman (wunkirle) charged with welcoming and feeding visitors during village celebrations. At festival times the wunkirle marches with her spoon at the head of a line of women carrying pots of cooked rice or soup. The ladle is used to indicate by gesture the distribution of food to the guests. The owner of the spoon may also dance among \tthe gathered crowd, balancing a heap of uncooked rice in the spoon’s cavity as a symbol of her generosity and the bounty of her \tfeast. This spoon combines the delicate face of a mask with the horns of a ram or antelope."
+  },
+  {
+   "label": "Description",
+   "value": "Ceremonial spoon: a unique specimen. Face with curved horns carved from  handle. Female use."
+  },
+  {
+   "label": "Media",
+   "value": "R.2011-7822"
+  },
+  {
+   "value": "1681876"
+  }
+ ],
+ "attribution": "null",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16586/spoon-wunkirmian"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/16586/spoon-wunkirmian"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "R.2011-7822",
+     "width": 900,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8746"
+        },
+        "format": "image/jpeg",
+        "width": 900,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8746/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16586/canvas/8746",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16586/annotation/8746",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16586/canvas/8746",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16586/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-16586/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8746"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/8746/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

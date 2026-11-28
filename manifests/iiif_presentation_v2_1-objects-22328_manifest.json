@@ -1,0 +1,174 @@
+{
+ "label": "22 and Cheetah",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2018.17.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Emma Amos"
+  },
+  {
+   "label": "Title",
+   "value": "22 and Cheetah"
+  },
+  {
+   "label": "Date",
+   "value": "1983"
+  },
+  {
+   "label": "Medium",
+   "value": "Acrylic and hand woven African fabrics on linen"
+  },
+  {
+   "label": "Classifications",
+   "value": "Mixed Media"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds provided by the Jolie and Matthew Johnson Fund for Acquisitions; Sotheby’s, in honor of Blake Byrne (A.B.’57); Lori Arthur Stroud (A.B.’79) and Thomas K. Stroud; Ruth (A.B.’81, P’11) and John (A.B.’81, P’11) Caccavale; Trent A. Carmichael (A.B.’88, P’17, P’19); Gail Belvett; Laurie Cone; and Michelle F. Hooper"
+  },
+  {
+   "label": "Dimensions",
+   "value": "84 × 62 inches (213.4 × 157.5 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "This mixed-media work is from a series of textile pieces by Emma Amos that includes athletes and animals. The fabric’s vivid colors and crisscrossing lines convey the sense of excitement and dynamism associated with basketball. Amos noted, “Cheetahs are with basketball players because of their speed, but we don’t give either of them enough land to run.” Her series addresses issues related to the black body, including displacement from the African continent, social and cultural hierarchies, and physical and political power. \r\n\r\nAmos belonged to the art group Spiral, founded in New York City in 1963 by Romare Bearden, Norman Lewis, and Hale Woodruff. She was the only female member of the group, which included African American artists who met to discuss the place of the black artist in the United States, as well as civil rights, social engagement, and current political issues. \r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A figure of a dark-skinned man playing basketball is woven into a cloth. He is running and dribbling a ball; a cheetah running to his left parallels his pose. Multicolored lines, mostly in Earth tones, fill the background with linear patterns."
+  },
+  {
+   "label": "Media",
+   "value": "L_17_2018_1_v2_1500"
+  },
+  {
+   "value": "1688312"
+  }
+ ],
+ "attribution": "© Emma Amos",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/22328/22-and-cheetah"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/22328/22-and-cheetah"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Emma Amos. Courtesy of RYAN LEE Gallery, New York.",
+     "width": 1456,
+     "height": 2000,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30402"
+        },
+        "format": "image/jpeg",
+        "width": 1456,
+        "height": 2000,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30402/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-22328/canvas/30402",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-22328/annotation/30402",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-22328/canvas/30402",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-22328/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-22328/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30402"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/30402/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

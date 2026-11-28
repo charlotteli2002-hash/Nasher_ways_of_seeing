@@ -1,0 +1,167 @@
+{
+ "label": "Lagos 2002 (Left Panel)",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2021.22.1.A"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Alfredo Jaar"
+  },
+  {
+   "label": "Title",
+   "value": "Lagos 2002 (Left Panel)"
+  },
+  {
+   "label": "Date",
+   "value": "1991"
+  },
+  {
+   "label": "Medium",
+   "value": "Lightbox with two color transparencies"
+  },
+  {
+   "label": "Classifications",
+   "value": "Photograph"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase with funds from The Duke Endowment"
+  },
+  {
+   "label": "Edition",
+   "value": "2 + 1AP"
+  },
+  {
+   "label": "State",
+   "value": "2"
+  },
+  {
+   "label": "Dimensions",
+   "value": "66 × 132 × 5 inches (167.64 × 335.28 × 12.7 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Media",
+   "value": "24713_OB_01"
+  },
+  {
+   "value": "1689909"
+  }
+ ],
+ "attribution": "© Alfredo Jaar",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/30089/lagos-2002-left-panel"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/30089/lagos-2002-left-panel"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Alfredo Jaar. Image courtesy of the artist and Galerie Lelong & Co., New York.",
+     "width": 1200,
+     "height": 801,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38865"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 801,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38865/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-30089/canvas/38865",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-30089/annotation/38865",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-30089/canvas/38865",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-30089/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-30089/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38865"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/38865/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

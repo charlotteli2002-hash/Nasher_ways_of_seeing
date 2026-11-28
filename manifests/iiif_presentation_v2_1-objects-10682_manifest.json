@@ -1,0 +1,174 @@
+{
+ "label": "Test for Three Studies for Figures at the Base of a Crucifixion",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2001.22.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Paul Pfeiffer"
+  },
+  {
+   "label": "Title",
+   "value": "Test for Three Studies for Figures at the Base of a Crucifixion"
+  },
+  {
+   "label": "Date",
+   "value": "1999"
+  },
+  {
+   "label": "Medium",
+   "value": "Videotape, paper, projector, metal armature"
+  },
+  {
+   "label": "Classifications",
+   "value": "Installation"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Blake Byrne, A.B.’57\r\n"
+  },
+  {
+   "label": "Dimensions",
+   "value": "approximate height: 48 inches (121.9 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Label Text",
+   "value": "In his art, Pfeiffer often appropriates film footage from famous movies or sports events, and then alters the material to disrupt the myths of American culture and desire associated with celebrityhood. This video sculpture is a preliminary study for the final version with the same title. In this early test version, Pfeiffer manipulated brief clips from three pop-culture, but very dissimilar, American films, here shown simultaneously and repeated as loops: The Nutty Professor, Saving Private Ryan, and Show Girls. In this work Pfeiffer has digitally replaced the backgrounds of each with a flat green color, focusing attention instead on the infinitely repeated, exaggerated bodily gestures of each character. The viewer is invited to speculate on their juxtaposition, as well as their possible iconographic relation to the subject matter of traditional religious triptychs. Through the repetition of a single gesture, each figure is transformed into frenzied, ecstatic abandon-whether preaching, dying, or writhing in a shallow pool. All narrative and context are eliminated. For the final version, Paul Pfeiffer completely altered the program of this piece, showing instead footage taken from a basketball game. There he digitally removed the central figures of the celebrity athletes, giving the viewer only the play of the basketball moving throughout the court and the erupting excitement of the fans. \r\n\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "Video triptych installation; videotapes, 3 paper screens, projector, metal armature"
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-185"
+  },
+  {
+   "value": "1682198"
+  }
+ ],
+ "attribution": "© Paul Pfeiffer. Courtesy Paula Cooper\r\nGallery, New York",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10682/test-for-three-studies-for-figures-at-the-base-of-a-crucifix"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/10682/test-for-three-studies-for-figures-at-the-base-of-a-crucifix"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Paul Pfeiffer",
+     "width": 1267,
+     "height": 1545,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10141"
+        },
+        "format": "image/jpeg",
+        "width": 1267,
+        "height": 1545,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10141/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10682/canvas/10141",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10682/annotation/10141",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10682/canvas/10141",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10682/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-10682/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10141"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/10141/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "label": "D Day",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2022.6.7"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Dapper Bruce Lafitte"
+  },
+  {
+   "label": "Title",
+   "value": "D Day"
+  },
+  {
+   "label": "Date",
+   "value": "2016"
+  },
+  {
+   "label": "Medium",
+   "value": "Ink on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Drawing"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Katherine Hudson in honor of Diego Cortez"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 11 × 14 inches (27.94 × 35.56 cm)\r\nFLOATS"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "WORKS ON PAPER",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Description",
+   "value": "Figures in green uniforms are grouped on three walkways and behind a fence extending across the image. Some of the green figures are lying down in red pools of blood. A row of figures in grey uniforms shoot at the green figures from behind a brown wall near the top of the image. Thin black text is handwritten on thin white fields in the top and bottom sections of the piece."
+  },
+  {
+   "label": "Media",
+   "value": "25407_OB_02_CROP"
+  },
+  {
+   "value": "1690035"
+  }
+ ],
+ "attribution": "© Dapper Bruce Lafitte",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/25407/d-day"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/25407/d-day"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Dapper Bruce Lafitte",
+     "width": 1200,
+     "height": 963,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41099"
+        },
+        "format": "image/jpeg",
+        "width": 1200,
+        "height": 963,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41099/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25407/canvas/41099",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25407/annotation/41099",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25407/canvas/41099",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25407/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-25407/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41099"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/41099/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

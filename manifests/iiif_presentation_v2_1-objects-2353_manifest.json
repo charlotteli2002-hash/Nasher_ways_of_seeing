@@ -1,0 +1,183 @@
+{
+ "label": "Don't Blab, The Enemy is Listening",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "1997.5.1.5"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Vitaly Komar"
+  },
+  {
+   "label": "Title",
+   "value": "Don't Blab, The Enemy is Listening"
+  },
+  {
+   "label": "Date",
+   "value": "1980"
+  },
+  {
+   "label": "Medium",
+   "value": "Offset photolithograph on paper"
+  },
+  {
+   "label": "Classifications",
+   "value": "Print"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Museum purchase"
+  },
+  {
+   "label": "Edition",
+   "value": "10"
+  },
+  {
+   "label": "State",
+   "value": "5"
+  },
+  {
+   "label": "Dimensions",
+   "value": "Sheet: 24 × 20 inches (60.96 × 50.8 cm)\r\nImage: 24 × 16 3/4 inches (60.96 × 42.55 cm)\r\nMat: 28 × 22 inches (71.12 × 55.88 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "RUSSIAN",
+    "WORKS ON PAPER"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Ronald Feldman Fine Arts, Inc."
+  },
+  {
+   "label": "Description",
+   "value": "A propaganda poster with a red background. On the west side, there is an illustration of a missile. On the east side, there is a woman holding her finger to her mouth, wearing jewelry including rings and a necklace. The text at the bottom of the poster reads: \"DON'T BLAB THE ENEMY IS LISTENING\"."
+  },
+  {
+   "label": "Media",
+   "value": "R.2012-1161"
+  },
+  {
+   "value": "1682570"
+  }
+ ],
+ "attribution": "© Vitaly Komar and Alex Melamid",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2353/dont-blab-the-enemy-is-listening"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/2353/dont-blab-the-enemy-is-listening"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Vitaly Komar and Alex Melamid. Photo by Peter Paul Geoffrion.",
+     "width": 1040,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11141"
+        },
+        "format": "image/jpeg",
+        "width": 1040,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11141/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2353/canvas/11141",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2353/annotation/11141",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2353/canvas/11141",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2353/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-2353/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11141"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/11141/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

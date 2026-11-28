@@ -1,0 +1,174 @@
+{
+ "label": "Hot Rhythm",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2016.24.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Archibald J. Motley, Jr."
+  },
+  {
+   "label": "Title",
+   "value": "Hot Rhythm"
+  },
+  {
+   "label": "Date",
+   "value": "1961"
+  },
+  {
+   "label": "Medium",
+   "value": "Oil on canvas"
+  },
+  {
+   "label": "Classifications",
+   "value": "Painting"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Mara Motley, M.D., and Valerie Gerrard Browne in honor of Professor Richard J. Powell and C.T. Woods-Powell and in memory of Archie Motley"
+  },
+  {
+   "label": "Dimensions",
+   "value": "39 7/8 × 48 1/4 × 7/8 inches (101.3 × 122.6 × 2.2 cm)\r\nFrame: 44 1/2 × 52 3/4 × 1 7/8 inches (113 × 134 × 4.8 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Collections",
+   "value": [
+    "MODERN & CONTEMPORARY",
+    "ART OF THE UNITED STATES"
+   ]
+  },
+  {
+   "label": "Provenance",
+   "value": "Archibald John Motley, Jr., 1961 - 1981\r\nArchie Motley, 1981 - 1986\r\nArchie Motley and Valerie Gerrard Browne, 1986 - 2002\r\nValerie Gerrard Browne, 2002 - 2016"
+  },
+  {
+   "label": "Label Text",
+   "value": "In Hot Rhythm Archibald Motley created rhythmic intrigue by improvising over a fairly conventional nightclub scenario, as his visual elements—and privileging of color and atmosphere over naturalism—strut across an implied system of anticipated shapes and recurring intervals. Under Motley’s direction, the jazz band and dancers in Hot Rhythm—flattened, collapsed, and fragmented—were transformed into compositional ephemera, linking Motley’s painting to pioneering Belgian jazz scholar Robert Goffin’s “hot jazz” theory, and to an idiosyncratic strain of early- to mid-twentieth-century figural modernism."
+  },
+  {
+   "label": "Media",
+   "value": "2016_24_1_v2_1500"
+  },
+  {
+   "value": "1687528"
+  }
+ ],
+ "attribution": "© Nasher Museum of Art at Duke University",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/18073/hot-rhythm"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/18073/hot-rhythm"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Nasher Museum of Art at Duke University. Photo by Peter Paul Geoffrion.",
+     "width": 1500,
+     "height": 1236,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/27966"
+        },
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 1236,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/27966/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-18073/canvas/27966",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-18073/annotation/27966",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-18073/canvas/27966",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-18073/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-18073/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/27966"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/27966/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}

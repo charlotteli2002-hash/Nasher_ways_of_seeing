@@ -1,0 +1,171 @@
+{
+ "label": "ROZ OF NEGATIVE TREND: SUSPENDED ANIMATION from MABUHAY GARDENS PUNK PHOTOS",
+ "metadata": [
+  {
+   "label": "Object number",
+   "value": "2017.20.1"
+  },
+  {
+   "label": "Primary Maker",
+   "value": "Bruce Conner"
+  },
+  {
+   "label": "Title",
+   "value": "ROZ OF NEGATIVE TREND: SUSPENDED ANIMATION from MABUHAY GARDENS PUNK PHOTOS"
+  },
+  {
+   "label": "Date",
+   "value": "1978"
+  },
+  {
+   "label": "Medium",
+   "value": "Gelatin silver print"
+  },
+  {
+   "label": "Classifications",
+   "value": "Photograph"
+  },
+  {
+   "label": "Credit Line",
+   "value": "Gift of Kristine Stiles"
+  },
+  {
+   "label": "Dimensions",
+   "value": "13 1/8 × 10 1/8 inches (33.34 × 25.72 cm)"
+  },
+  {
+   "label": "On View",
+   "value": "1"
+  },
+  {
+   "label": "Provenance",
+   "value": "From the artist to Kristine Stiles, Durham, North Carolina; loan 2012 to Nasher Museum of Art at Duke University."
+  },
+  {
+   "label": "Label Text",
+   "value": "Bruce Conner began photographing the San Francisco punk rock scene in 1978 at the invitation of V. Vale, publisher of Search & Destroy (1977-1979), the punk newspaper that later morphed into the counter-cultural magazine RE/Search (1980-present). Conner’s photographs document punk bands at Mabuhay Gardens, a nightclub in San Francisco’s North Beach, a district notorious for its topless dancers, strip clubs, and nightclubs. North Beach was also the site where Conner established the Rat Bastard Protective Association in 1959, a group of artists that included Manuel Neri, Joan Brown, Jay DeFeo, Wally Hedrick, Wallace Berman, Jess, and George Herms. Nineteen years later, photographing the punk music scene at Mabuhay Gardens, Conner remembered:\r\n\r\nI had always liked the idea of action photos... Live-sport events. They're floating in the air, part of this suspended sphere, and they've got these beatific looks on their faces, they're in anguish. Or combat photography. I always thought, gosh, combat photography. Maybe I could work on that.\r\n\r\nApproaching the punk club like a combat photographer, Conner sometimes wore kneepads and a helmet to protect himself, as much from the aggressive moshing, drinking, and dancing at the club, as from himself as he participated in the gritty scene that he photographed. EH\r\n"
+  },
+  {
+   "label": "Description",
+   "value": "A light-skinned person performing with a microphone is photographed in black and white. Their T-shirt is ripped revealing their chest and a beer bottle has fallen out of their hand, the liquid spewing out; a hand from the audience reaches out to them."
+  },
+  {
+   "label": "Media",
+   "value": "R.2015-643"
+  },
+  {
+   "value": "1686999"
+  }
+ ],
+ "attribution": "© Conner Family Trust, San Francisco",
+ "related": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17688/roz-of-negative-trend-suspended-animation-from-mabuhay-gard"
+  }
+ ],
+ "rendering": [
+  {
+   "format": "text/html",
+   "label": "View details",
+   "@id": "https://emuseum.nasher.duke.edu/objects/17688/roz-of-negative-trend-suspended-animation-from-mabuhay-gard"
+  }
+ ],
+ "sequences": [
+  {
+   "label": "default",
+   "canvases": [
+    {
+     "label": "© Conner Family Trust, San Francisco",
+     "width": 1167,
+     "height": 1500,
+     "images": [
+      {
+       "resource": {
+        "service": {
+         "profile": "http://iiif.io/api/image/2/level2.json",
+         "tiles": [
+          {
+           "width": 256,
+           "height": 256,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 512,
+           "height": 512,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          },
+          {
+           "width": 1024,
+           "height": 1024,
+           "scaleFactors": [
+            1,
+            2,
+            4,
+            8
+           ],
+           "@type": "iiif:Tile",
+           "@context": "http://iiif.io/api/image/2/context.json"
+          }
+         ],
+         "@context": "http://iiif.io/api/image/2/context.json",
+         "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25829"
+        },
+        "format": "image/jpeg",
+        "width": 1167,
+        "height": 1500,
+        "@type": "dctypes:Image",
+        "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25829/full/full/0/default.jpg",
+        "@context": "http://iiif.io/api/presentation/2/context.json"
+       },
+       "motivation": "sc:painting",
+       "on": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17688/canvas/25829",
+       "@type": "oa:Annotation",
+       "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17688/annotation/25829",
+       "@context": "http://iiif.io/api/presentation/2/context.json"
+      }
+     ],
+     "@type": "sc:Canvas",
+     "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17688/canvas/25829",
+     "@context": "http://iiif.io/api/presentation/2/context.json"
+    }
+   ],
+   "@type": "sc:Sequence",
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17688/sequence/default",
+   "@context": "http://iiif.io/api/presentation/2/context.json"
+  }
+ ],
+ "logo": [
+  {
+   "@id": "https://emuseum.nasher.duke.edu/internal/media/logodispatcher/NasherMuseum_300x300_RGB.png"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "@id": "https://emuseum.nasher.duke.edu/apis/iiif/presentation/v2/1-objects-17688/manifest",
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "thumbnail": [
+  {
+   "service": {
+    "profile": "http://iiif.io/api/image/2/level2.json",
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25829"
+   },
+   "@id": "https://emuseum.nasher.duke.edu/apis/iiif/image/v2/25829/full/%21100%2C100/0/default.jpg"
+  }
+ ]
+}
