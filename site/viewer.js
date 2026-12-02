@@ -1,5 +1,5 @@
 // Simple viewer: reads data.json, draws each artwork as a tiny image tile,
-// switches between the 10 layouts, and shows metadata + 5 neighbours on click.
+// switches between layouts (model × method × slider level), and shows metadata + 5 neighbours on click.
 // The Search tab filters artworks by their metadata: matches stay bright on the map.
 
 const el = (id) => document.getElementById(id);
@@ -29,7 +29,10 @@ function setup() {
   });
   map.onclick = clearSelection;              // click empty space to deselect
 
-  el("model").onchange = el("method").onchange = draw;
+  el("model").onchange = draw;
+  el("method").onchange = () => { resetLevel(); draw(); };
+  el("level").oninput = draw;
+  resetLevel();
   el("size").oninput = draw;
   window.onresize = draw;
   document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => showTab(b.dataset.tab)));
@@ -39,9 +42,27 @@ function setup() {
   draw();
 }
 
-// Position and size every tile for the current model/method
+// The slider steps through the parameter values computed for the current method
+// (UMAP n_neighbors or t-SNE perplexity). Switching method puts it back on that method's default.
+function resetLevel() {
+  const lv = data.levels[el("method").value];
+  el("level").max = lv.values.length - 1;
+  el("level").value = lv.default;
+  el("level-name").textContent = lv.param;
+}
+
+// "method_value" part of a layout key, e.g. "umap_15" or "tsne_30"
+function methodKey() {
+  const m = el("method").value;
+  return m + "_" + data.levels[m].values[+el("level").value];
+}
+
+const layoutKey = () => el("model").value + "_" + methodKey();
+
+// Position and size every tile for the current model/method/level
 function draw() {
-  const key = el("model").value + "_" + el("method").value;
+  el("level-value").textContent = data.levels[el("method").value].values[+el("level").value];
+  const key = layoutKey();
   const coords = data.layouts[key];
   const size = +el("size").value;
   const map = el("map");
@@ -68,8 +89,8 @@ function draw() {
 }
 
 function updateStatus() {
-  const key = el("model").value + "_" + el("method").value;
-  const q = data.quality[el("model").value][el("method").value + "_trustworthiness"];
+  const key = layoutKey();
+  const q = data.quality[el("model").value][methodKey() + "_trustworthiness"];
   const m = matches ? ` · ${matches.length} matching` : "";
   el("status").textContent = `${data.images.length} objects${m} · ${key} · trustworthiness ${q}`;
 }
@@ -212,7 +233,7 @@ function renderResults(list) {
 // Download the matching objects: index = row in every model's embedding (reference order)
 function exportMatches() {
   if (!matches || !matches.length) return;
-  const key = el("model").value + "_" + el("method").value;
+  const key = layoutKey();
   const cols = ["index", "object_number", "title", "maker", "date", "classification", "collections", `x_${key}`, `y_${key}`];
   const rows = matches.map((i) => {
     const m = data.images[i].meta, [x, y] = data.layouts[key][i];

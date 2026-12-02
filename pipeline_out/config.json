@@ -3,9 +3,23 @@
     "seed": 42,
     "k_neighbours": 5,
     "pca_dims": 50,
-    "umap_n_neighbors": 15,
+    "umap_n_neighbors": [
+      5,
+      10,
+      15,
+      30,
+      50
+    ],
+    "umap_default": 15,
     "umap_min_dist": 0.3,
-    "tsne_perplexity": 30.0,
+    "tsne_perplexity": [
+      5,
+      15,
+      30,
+      50,
+      80
+    ],
+    "tsne_default": 30,
     "decimals": 4,
     "nudge": true,
     "nudge_min_dist": 0.015,

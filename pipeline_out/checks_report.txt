@@ -12,7 +12,7 @@
 [OK   ] clip       every row has an image file
 [WARN ] clip       4 groups of identical embeddings (same picture?): [['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2021.22.1.a', '2021.22.1.b']]
 [OK   ] clip       row order aligned
-[OK   ] clip       layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.912, 'tsne_trustworthiness': 0.955}
+[OK   ] clip       10 layouts done (PCA 50d for t-SNE; n_neighbors [5, 10, 15, 30, 50], perplexity [5.0, 15.0, 30.0, 50.0, 80.0]); {'umap_5_trustworthiness': 0.93, 'umap_10_trustworthiness': 0.924, 'umap_15_trustworthiness': 0.912, 'umap_30_trustworthiness': 0.91, 'umap_50_trustworthiness': 0.904, 'tsne_5_trustworthiness': 0.951, 'tsne_15_trustworthiness': 0.956, 'tsne_30_trustworthiness': 0.955, 'tsne_50_trustworthiness': 0.946, 'tsne_80_trustworthiness': 0.947}
 [OK   ] clip       top-5 neighbours (median cosine of 1st neighbour 0.839)
 [OK   ] dinov2     embeddings (315, 768), dtype float32
 [OK   ] dinov2     metadata rows match (315)
@@ -22,7 +22,7 @@
 [WARN ] dinov2     4 groups of identical embeddings (same picture?): [['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2021.22.1.a', '2021.22.1.b']]
 [WARN ] dinov2     row order differed from reference — reordered by image id
 [OK   ] dinov2     row order aligned
-[OK   ] dinov2     layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.923, 'tsne_trustworthiness': 0.941}
+[OK   ] dinov2     10 layouts done (PCA 50d for t-SNE; n_neighbors [5, 10, 15, 30, 50], perplexity [5.0, 15.0, 30.0, 50.0, 80.0]); {'umap_5_trustworthiness': 0.935, 'umap_10_trustworthiness': 0.927, 'umap_15_trustworthiness': 0.923, 'umap_30_trustworthiness': 0.919, 'umap_50_trustworthiness': 0.913, 'tsne_5_trustworthiness': 0.938, 'tsne_15_trustworthiness': 0.94, 'tsne_30_trustworthiness': 0.941, 'tsne_50_trustworthiness': 0.935, 'tsne_80_trustworthiness': 0.93}
 [OK   ] dinov2     top-5 neighbours (median cosine of 1st neighbour 0.578)
 [OK   ] vit        embeddings (315, 768), dtype float32
 [OK   ] vit        metadata rows match (315)
@@ -32,7 +32,7 @@
 [WARN ] vit        4 groups of identical embeddings (same picture?): [['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2021.22.1.a', '2021.22.1.b']]
 [WARN ] vit        row order differed from reference — reordered by image id
 [OK   ] vit        row order aligned
-[OK   ] vit        layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.94, 'tsne_trustworthiness': 0.954}
+[OK   ] vit        10 layouts done (PCA 50d for t-SNE; n_neighbors [5, 10, 15, 30, 50], perplexity [5.0, 15.0, 30.0, 50.0, 80.0]); {'umap_5_trustworthiness': 0.937, 'umap_10_trustworthiness': 0.942, 'umap_15_trustworthiness': 0.94, 'umap_30_trustworthiness': 0.935, 'umap_50_trustworthiness': 0.924, 'tsne_5_trustworthiness': 0.951, 'tsne_15_trustworthiness': 0.959, 'tsne_30_trustworthiness': 0.954, 'tsne_50_trustworthiness': 0.953, 'tsne_80_trustworthiness': 0.947}
 [OK   ] vit        top-5 neighbours (median cosine of 1st neighbour 0.566)
 [OK   ] hsv        embeddings (315, 3072), dtype float32
 [OK   ] hsv        metadata rows match (315)
@@ -42,7 +42,7 @@
 [WARN ] hsv        4 groups of identical embeddings (same picture?): [['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b'], ['1973.1.597', '1980.62.1'], ['2021.22.1.a', '2021.22.1.b']]
 [WARN ] hsv        row order differed from reference — reordered by image id
 [OK   ] hsv        row order aligned
-[OK   ] hsv        layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.909, 'tsne_trustworthiness': 0.949}
+[OK   ] hsv        10 layouts done (PCA 50d for t-SNE; n_neighbors [5, 10, 15, 30, 50], perplexity [5.0, 15.0, 30.0, 50.0, 80.0]); {'umap_5_trustworthiness': 0.929, 'umap_10_trustworthiness': 0.917, 'umap_15_trustworthiness': 0.909, 'umap_30_trustworthiness': 0.901, 'umap_50_trustworthiness': 0.88, 'tsne_5_trustworthiness': 0.942, 'tsne_15_trustworthiness': 0.953, 'tsne_30_trustworthiness': 0.949, 'tsne_50_trustworthiness': 0.941, 'tsne_80_trustworthiness': 0.93}
 [OK   ] hsv        top-5 neighbours (median cosine of 1st neighbour 0.671)
 [OK   ] depth      embeddings (315, 293), dtype float64
 [OK   ] depth      metadata rows match (315)
@@ -52,13 +52,13 @@
 [WARN ] depth      4 groups of identical embeddings (same picture?): [['2021.22.1.a', '2021.22.1.b'], ['1973.1.597', '1980.62.1'], ['2006.1.229.a', '2006.1.229.b'], ['2006.1.230.a', '2006.1.230.b']]
 [WARN ] depth      row order differed from reference — reordered by image id
 [OK   ] depth      row order aligned
-[OK   ] depth      layouts done (PCA 50d for t-SNE, perplexity 30); {'umap_trustworthiness': 0.951, 'tsne_trustworthiness': 0.967}
+[OK   ] depth      10 layouts done (PCA 50d for t-SNE; n_neighbors [5, 10, 15, 30, 50], perplexity [5.0, 15.0, 30.0, 50.0, 80.0]); {'umap_5_trustworthiness': 0.962, 'umap_10_trustworthiness': 0.957, 'umap_15_trustworthiness': 0.951, 'umap_30_trustworthiness': 0.944, 'umap_50_trustworthiness': 0.943, 'tsne_5_trustworthiness': 0.97, 'tsne_15_trustworthiness': 0.976, 'tsne_30_trustworthiness': 0.967, 'tsne_50_trustworthiness': 0.967, 'tsne_80_trustworthiness': 0.954}
 [OK   ] depth      top-5 neighbours (median cosine of 1st neighbour 0.793)
-[OK   ] layouts    10 layouts aligned to clip_umap and scaled to [0,1]
+[OK   ] layouts    50 layouts aligned to clip_umap_15 and scaled to [0,1]
 [OK   ] sprite     built new sprite, 96px cells
 [OK   ] images     315 panel images written
 [WARN ] metadata   3 objects in nasher_objects.csv have no image/embedding (left out): ['2024.2.4', '2025.13.28', '2025.14.1']
 [OK   ] metadata   11 fields per object from nasher_objects.csv
-[OK   ] export     site/data.json (323 KB)
+[OK   ] export     site/data.json (520 KB)
 
 0 error(s)
